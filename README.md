@@ -1,7 +1,8 @@
 # erdos-attack-logs
 
-Honest attempt logs against a spread of Erdos problems, published **including the ones that went
-nowhere and the one that was refuted.**
+**Attempt logs against a spread of Erdos problems, carrying the computations that landed and the
+prior-art verdict that retired a lane.** Published complete, including the attempts that went
+nowhere and the problem that was refuted.
 
 Author: Jared Wilder. First public timestamp: 2026-09-10.
 
