@@ -1,46 +1,48 @@
-# erdos-attack-logs
+# Erdős research logs
 
-**Attempt logs across a spread of Erdős problems, preserving both the research provenance and the mathematical outputs that survived:** computations, refutations, finite verifications, route eliminations, and prior-art verdicts.
+Research records across a range of Erdős problems, preserving both provenance and the mathematical outputs that survived: computations, refutations, finite verifications, eliminated approaches, and prior-art findings.
+
+The repository retains its historical name, `erdos-attack-logs`, but the contents are ordinary mathematical research logs rather than a separate class of result.
 
 Author: Jared Wilder. First public timestamp: 2026-09-10.
 
-## The problems attacked
+## Problems and directories
 
 | directory | problem / content |
 |---|---|
 | `erdos345-power-completeness-threshold-2026-07-17` | #345, monotonicity of the anti-Waring threshold `T(n^k)`; known finite terms independently reproduced and the computational boundary stated. |
-| `erdos835-johnson-graph-coloring-2026-07-17` | #835, Johnson graph colouring and the Steiner-system route. |
+| `erdos835-johnson-graph-coloring-2026-07-17` | #835, Johnson graph colouring and the Steiner-system approach. |
 | `erdos950-fn-reciprocal-cluster-2026-07-15` | #950, prime reciprocal sums; the tested growth mechanism is **refuted by its own data**. |
 | `prime-gap-cramer-2026-05-23` | Cramér-type prime-gap work with a Lean directory. |
-| `bombieri-bvk` | Bombieri–Vinogradov / BVK dispatch material. |
-| `phnc`, `eg203-r1-2026-05-23` | PHNC and EG203 round-one attacks. |
-| `research-findings/` | Kummer step-4, PHNC swarm, and PHNC large-sieve swarm outputs. |
-| `computational/` | Verification scripts, Poisson-binomial and matroid computation, finite-example checkers. |
-| `synthesis/` | EG203 master synthesis, gold inventory, status map, and claim-discipline files. |
+| `bombieri-bvk` | Bombieri–Vinogradov / BVK notes and computations. |
+| `phnc`, `eg203-r1-2026-05-23` | PHNC and early EG203 work. |
+| `research-findings/` | Kummer step-4, PHNC, and large-sieve research outputs. |
+| `computational/` | Verification scripts, Poisson-binomial and matroid computations, finite-example checkers. |
+| `synthesis/` | EG203 synthesis, result inventory, status map, and evidence notes. |
 
-## What an attack log records
+## What a research log records
 
 The #345 dossier is representative. It:
 
 - freezes the source problem and underlying sequence (OEIS A001661 / anti-Waring numbers);
-- identifies which part of the question is infinitary and which finite terms can be checked exactly;
-- independently reproduces the known finite terms and records the empirical monotonicity range;
-- records alternative targets surveyed before the lane was chosen and why they were rejected;
-- preserves the route-selection and stopping logic alongside the computation.
+- separates the infinitary question from finite terms that can be checked exactly;
+- independently reproduces known finite terms and records the observed monotonicity range;
+- records alternative mathematical approaches considered and why they were abandoned;
+- preserves the stopping condition alongside the computation.
 
-That is the role of this repository: not merely a transcript dump, but a provenance layer tying each mathematical output to the question, route, computation, and stopping condition that produced it.
+That provenance matters when a later theorem or computation is extracted into a cleaner subject repository: a reader can still recover how the result arose and what alternatives were tested.
 
-## Refutations and prior-art outcomes are mathematical outputs too
+## Refutations and prior art
 
-The Erdős #950 lane records a genuine refutation of the tested growth mechanism, with the oscillation band and near-zero `R^2` preserved rather than deleted after the route died.
+The Erdős #950 record contains a genuine refutation of the tested growth mechanism, with the oscillation band and near-zero `R^2` retained as the mathematical evidence.
 
-Other lanes terminate because a literature result already occupies the intended theorem. Those prior-art verdicts are kept beside the attempted derivation so a rediscovery cannot later be promoted as new work.
+Other projects stop because the intended theorem was already present in the literature. Those prior-art findings remain attached to the attempted derivations so rediscoveries are not later mistaken for new results.
 
 ## Relationship to the rest of the release
 
-When an output becomes substantial enough to stand alone, it is extracted into a focused repository: kernel-verified theorem work in `erdos-theorems`, the Kummer/EG203 papers in `eg203-kummer-papers`, exact search frontiers in `erdos-computational-searches`, and correction/retraction records in their dedicated repositories.
+Substantial results are extracted into focused repositories: kernel-verified theorem work in `erdos-theorems`, Kummer/EG203 papers in `eg203-kummer-papers`, exact search frontiers in `erdos-computational-searches`, and corrections/retractions in dedicated historical records.
 
-This repository keeps the attack-level provenance that those polished subject homes intentionally omit.
+This repository keeps the research provenance that those subject-focused repositories intentionally omit.
 
 ## License
 
