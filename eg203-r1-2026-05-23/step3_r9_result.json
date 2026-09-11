@@ -1,0 +1,101 @@
+{
+  "rows": [
+    {
+      "M": 144,
+      "Pmax": 200000,
+      "S": 0.701388888888889,
+      "n_candidates": 9,
+      "largest_prime": 577,
+      "elapsed_sec": 0.10718202590942383
+    },
+    {
+      "M": 144,
+      "Pmax": 1000000,
+      "S": 0.701388888888889,
+      "n_candidates": 9,
+      "largest_prime": 577,
+      "elapsed_sec": 0.7260844707489014
+    },
+    {
+      "M": 144,
+      "Pmax": 5000000,
+      "S": 0.701388888888889,
+      "n_candidates": 9,
+      "largest_prime": 577,
+      "elapsed_sec": 3.7004950046539307
+    },
+    {
+      "M": 720,
+      "Pmax": 200000,
+      "S": 0.8902777777777778,
+      "n_candidates": 15,
+      "largest_prime": 577,
+      "elapsed_sec": 0.10529017448425293
+    },
+    {
+      "M": 720,
+      "Pmax": 1000000,
+      "S": 0.8902777777777778,
+      "n_candidates": 15,
+      "largest_prime": 577,
+      "elapsed_sec": 0.6718776226043701
+    },
+    {
+      "M": 720,
+      "Pmax": 5000000,
+      "S": 0.8902777777777778,
+      "n_candidates": 15,
+      "largest_prime": 577,
+      "elapsed_sec": 3.7934603691101074
+    },
+    {
+      "M": 5040,
+      "Pmax": 200000,
+      "S": 1.0214285714285714,
+      "n_candidates": 31,
+      "largest_prime": 13441,
+      "elapsed_sec": 0.12528681755065918
+    },
+    {
+      "M": 5040,
+      "Pmax": 1000000,
+      "S": 1.0214285714285714,
+      "n_candidates": 31,
+      "largest_prime": 13441,
+      "elapsed_sec": 0.7460079193115234
+    },
+    {
+      "M": 5040,
+      "Pmax": 5000000,
+      "S": 1.0214285714285714,
+      "n_candidates": 31,
+      "largest_prime": 13441,
+      "elapsed_sec": 3.894667387008667
+    },
+    {
+      "M": 25200,
+      "Pmax": 200000,
+      "S": 1.0655952380952383,
+      "n_candidates": 47,
+      "largest_prime": 110251,
+      "elapsed_sec": 0.11846399307250977
+    },
+    {
+      "M": 25200,
+      "Pmax": 1000000,
+      "S": 1.0655952380952383,
+      "n_candidates": 47,
+      "largest_prime": 110251,
+      "elapsed_sec": 0.7550301551818848
+    },
+    {
+      "M": 25200,
+      "Pmax": 5000000,
+      "S": 1.0655952380952383,
+      "n_candidates": 47,
+      "largest_prime": 110251,
+      "elapsed_sec": 3.784336566925049
+    }
+  ],
+  "elapsed_sec": 18.529770612716675
+}

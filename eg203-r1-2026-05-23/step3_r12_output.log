@@ -1,0 +1,21 @@
+>> EG203 R12: multi-restart sample-greedy at M=720720
+   Pmax_candidates = 5000000, sample_N = 200000, restarts = 20
+>> Enumerating candidates...
+   |candidates| = 99  S(M) = 1.248958  indep_pred = 0.7132
+>> Drawing sample of (K, L) pairs...
+   sample: K in [1, 720719], L in [1, 720719], n = 200,000
+>> Precomputing per-prime sample coset labels (this is the costly step)...
+   precomputed in 0.7s
+   restart  1: cov = 0.795160  primes_used = 99  (4.1s)
+   restart  2: cov = 0.795160  primes_used = 99  (4.1s)
+   restart  3: cov = 0.795160  primes_used = 99  (4.2s)
+   restart  4: cov = 0.795160  primes_used = 99  (4.1s)
+   restart  5: cov = 0.795160  primes_used = 99  (4.2s)
+   restart  6: cov = 0.795160  primes_used = 99  (4.2s)
+   restart  7: cov = 0.795160  primes_used = 99  (4.1s)
+   restart  8: cov = 0.795160  primes_used = 99  (4.2s)
+   restart  9: cov = 0.795160  primes_used = 99  (4.1s)
+   restart 10: cov = 0.795160  primes_used = 99  (4.2s)
+   restart 11: cov = 0.795160  primes_used = 99  (4.5s)
+   restart 12: cov = 0.795160  primes_used = 99  (4.2s)
+   restart 13: cov = 0.795160  primes_used = 99  (4.1s)

@@ -1,0 +1,51 @@
+{
+  "M": 720720,
+  "test_K": 50,
+  "swap_primes": [
+    5,
+    7,
+    11,
+    23,
+    13
+  ],
+  "baseline_primes": 8,
+  "baseline_positions": [
+    [
+      2,
+      10
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      6,
+      16
+    ],
+    [
+      30,
+      25
+    ],
+    [
+      39,
+      50
+    ],
+    [
+      43,
+      34
+    ],
+    [
+      45,
+      41
+    ],
+    [
+      49,
+      24
+    ]
+  ],
+  "best_primes": 0,
+  "best_description": "swap p=7 c=6->5, p=23 c=3->18",
+  "best_positions": [],
+  "n_tested": 266,
+  "elapsed_sec": 650.9634218215942
+}

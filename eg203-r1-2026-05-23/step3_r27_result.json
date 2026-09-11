@@ -1,0 +1,71 @@
+{
+  "rows": [
+    {
+      "M": 144,
+      "n_primes": 9,
+      "mu": 9533.94137651844,
+      "sum_c2": 182725632.0,
+      "log_mcd_bound": -0.994890943060362,
+      "mcd_bound": 0.3697637676501507,
+      "log_prod_primes": 30.731880340977703,
+      "log_expected_X0_classes": 29.73698939791734,
+      "no_m_X0_at_this_M": false
+    },
+    {
+      "M": 720,
+      "n_primes": 15,
+      "mu": 198257.23901891205,
+      "sum_c2": 127225728000.0,
+      "log_mcd_bound": -0.6178928341192439,
+      "mcd_bound": 0.5390791708750774,
+      "log_prod_primes": 55.07150271389532,
+      "log_expected_X0_classes": 54.453609879776074,
+      "no_m_X0_at_this_M": false
+    },
+    {
+      "M": 5040,
+      "n_primes": 31,
+      "mu": 8528265.20798088,
+      "sum_c2": 312942428467200.0,
+      "log_mcd_bound": -0.4648222857724788,
+      "mcd_bound": 0.6282467436542165,
+      "log_prod_primes": 151.8307845301101,
+      "log_expected_X0_classes": 151.36596224433762,
+      "no_m_X0_at_this_M": false
+    },
+    {
+      "M": 25200,
+      "n_primes": 47,
+      "mu": 204023777.66741282,
+      "sum_c2": 1.9615302729792e+17,
+      "log_mcd_bound": -0.42442069263055715,
+      "mcd_bound": 0.6541486285070773,
+      "log_prod_primes": 277.004442049751,
+      "log_expected_X0_classes": 276.5800213571204,
+      "no_m_X0_at_this_M": false
+    },
+    {
+      "M": 360360,
+      "n_primes": 81,
+      "mu": 38625019293.1781,
+      "sum_c2": 8.515680195267744e+21,
+      "log_mcd_bound": -0.35038706977921535,
+      "mcd_bound": 0.7044153790378467,
+      "log_prod_primes": 565.3247130323475,
+      "log_expected_X0_classes": 564.9743259625683,
+      "no_m_X0_at_this_M": false
+    },
+    {
+      "M": 720720,
+      "n_primes": 97,
+      "mu": 138278143378.80972,
+      "sum_c2": 1.4108948511196273e+23,
+      "log_mcd_bound": -0.27104564058926367,
+      "mcd_bound": 0.7625816909330644,
+      "log_prod_primes": 687.8011504333094,
+      "log_expected_X0_classes": 687.5301047927202,
+      "no_m_X0_at_this_M": false
+    }
+  ],
+  "elapsed_sec": 0.5636873245239258
+}

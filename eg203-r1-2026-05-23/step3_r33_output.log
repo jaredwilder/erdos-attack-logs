@@ -1,0 +1,29 @@
+>> EG203 R33: analytical scan of mu/sigma
+   M=       144: |cand|=  9, mu/sig= 28.43, log(prod_p)=  30.73, sub-G= 404.21, log E[#X=0]=-373.48  REJECTS  (0.1s)
+   M=       360: |cand|= 12, mu/sig= 24.27, log(prod_p)=  41.31, sub-G= 294.55, log E[#X=0]=-253.24  REJECTS  (0.1s)
+   M=       504: |cand|= 11, mu/sig= 28.57, log(prod_p)=  41.68, sub-G= 408.22, log E[#X=0]=-366.54  REJECTS  (0.1s)
+   M=       720: |cand|= 15, mu/sig= 44.39, log(prod_p)=  55.07, sub-G= 985.09, log E[#X=0]=-930.02  REJECTS  (0.1s)
+   M=       840: |cand|= 15, mu/sig= 38.80, log(prod_p)=  59.51, sub-G= 752.64, log E[#X=0]=-693.14  REJECTS  (0.1s)
+   M=     1,260: |cand|= 18, mu/sig= 39.13, log(prod_p)=  74.02, sub-G= 765.64, log E[#X=0]=-691.63  REJECTS  (0.1s)
+   M=     2,520: |cand|= 23, mu/sig= 20.77, log(prod_p)= 101.59, sub-G= 215.66, log E[#X=0]=-114.07  REJECTS  (0.1s)
+   M=     5,040: |cand|= 31, mu/sig= 29.13, log(prod_p)= 151.83, sub-G= 424.31, log E[#X=0]=-272.48  REJECTS  (0.2s)
+   M=     7,560: |cand|= 33, mu/sig= 24.43, log(prod_p)= 173.36, sub-G= 298.44, log E[#X=0]=-125.08  REJECTS  (0.2s)
+   M=     9,240: |cand|= 30, mu/sig= 42.64, log(prod_p)= 166.57, sub-G= 909.01, log E[#X=0]=-742.44  REJECTS  (0.3s)
+   M=    12,600: |cand|= 34, mu/sig= 22.63, log(prod_p)= 183.86, sub-G= 256.14, log E[#X=0]= -72.28  REJECTS  (0.5s)
+   M=    16,800: |cand|= 36, mu/sig= 18.27, log(prod_p)= 207.68, sub-G= 166.97, log E[#X=0]=  40.71  PERMITS  (1.1s)
+   M=    25,200: |cand|= 47, mu/sig= 37.34, log(prod_p)= 277.00, sub-G= 697.16, log E[#X=0]=-420.15  REJECTS  (0.5s)
+   M=    27,720: |cand|= 42, mu/sig= 26.20, log(prod_p)= 234.82, sub-G= 343.11, log E[#X=0]=-108.29  REJECTS  (0.3s)
+   M=    30,240: |cand|= 45, mu/sig= 16.50, log(prod_p)= 257.24, sub-G= 136.17, log E[#X=0]= 121.07  PERMITS  (0.5s)
+   M=    50,400: |cand|= 52, mu/sig= 23.80, log(prod_p)= 323.29, sub-G= 283.33, log E[#X=0]=  39.96  PERMITS  (1.4s)
+   M=    55,440: |cand|= 54, mu/sig= 21.00, log(prod_p)= 320.09, sub-G= 220.45, log E[#X=0]=  99.65  PERMITS  (0.4s)
+   M=    75,600: |cand|= 59, mu/sig= 20.93, log(prod_p)= 370.69, sub-G= 219.08, log E[#X=0]= 151.60  PERMITS  (25.7s)
+   M=   110,880: |cand|= 59, mu/sig= 24.02, log(prod_p)= 357.54, sub-G= 288.56, log E[#X=0]=  68.98  PERMITS  (0.8s)
+   M=   138,600: |cand|= 62, mu/sig= 29.54, log(prod_p)= 401.94, sub-G= 436.39, log E[#X=0]= -34.45  REJECTS  (2.2s)
+
+================ R33 SUMMARY ================
+sub-G PERMITS at M values: [16800, 30240, 50400, 55440, 75600, 110880]
+
+>> SMALLEST M where sub-G predicts EG203 positive resolution: 16800
+>>   log E[#X=0 classes] at M=16800: 40.7126
+>>   = approximately 480014183155015552 valid m's predicted to exist
+>> Saved (total 35.0s)

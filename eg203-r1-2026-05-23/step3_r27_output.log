@@ -1,0 +1,75 @@
+>> EG203 R27: McDiarmid / Hoeffding rigorous bounds
+
+>> M = 144
+   |primes| = 9
+   mu = E[X] = 9.5339e+03
+   sum c_i^2 = 1.8273e+08
+   2 mu^2 / sum_c2 = 0.9949
+   McDiarmid log(P[X=0]) <= -0.9949
+   log(prod_primes) = 30.7319
+   log(E[#X=0 classes]) <= 29.7370
+   -> E[#X=0 classes] >= 1: bound permits existence (need different argument)
+
+>> M = 720
+   |primes| = 15
+   mu = E[X] = 1.9826e+05
+   sum c_i^2 = 1.2723e+11
+   2 mu^2 / sum_c2 = 0.6179
+   McDiarmid log(P[X=0]) <= -0.6179
+   log(prod_primes) = 55.0715
+   log(E[#X=0 classes]) <= 54.4536
+   -> E[#X=0 classes] >= 1: bound permits existence (need different argument)
+
+>> M = 5040
+   |primes| = 31
+   mu = E[X] = 8.5283e+06
+   sum c_i^2 = 3.1294e+14
+   2 mu^2 / sum_c2 = 0.4648
+   McDiarmid log(P[X=0]) <= -0.4648
+   log(prod_primes) = 151.8308
+   log(E[#X=0 classes]) <= 151.3660
+   -> E[#X=0 classes] >= 1: bound permits existence (need different argument)
+
+>> M = 25200
+   |primes| = 47
+   mu = E[X] = 2.0402e+08
+   sum c_i^2 = 1.9615e+17
+   2 mu^2 / sum_c2 = 0.4244
+   McDiarmid log(P[X=0]) <= -0.4244
+   log(prod_primes) = 277.0044
+   log(E[#X=0 classes]) <= 276.5800
+   -> E[#X=0 classes] >= 1: bound permits existence (need different argument)
+
+>> M = 360360
+   |primes| = 81
+   mu = E[X] = 3.8625e+10
+   sum c_i^2 = 8.5157e+21
+   2 mu^2 / sum_c2 = 0.3504
+   McDiarmid log(P[X=0]) <= -0.3504
+   log(prod_primes) = 565.3247
+   log(E[#X=0 classes]) <= 564.9743
+   -> E[#X=0 classes] >= 1: bound permits existence (need different argument)
+
+>> M = 720720
+   |primes| = 97
+   mu = E[X] = 1.3828e+11
+   sum c_i^2 = 1.4109e+23
+   2 mu^2 / sum_c2 = 0.2710
+   McDiarmid log(P[X=0]) <= -0.2710
+   log(prod_primes) = 687.8012
+   log(E[#X=0 classes]) <= 687.5301
+   -> E[#X=0 classes] >= 1: bound permits existence (need different argument)
+
+
+================ R27 SUMMARY ================
+         M             mu      McD_log   log_prod    permits
+       144     9.5339e+03      -0.9949    30.7319 YES (existence)
+       720     1.9826e+05      -0.6179    55.0715 YES (existence)
+     5,040     8.5283e+06      -0.4648   151.8308 YES (existence)
+    25,200     2.0402e+08      -0.4244   277.0044 YES (existence)
+   360,360     3.8625e+10      -0.3504   565.3247 YES (existence)
+   720,720     1.3828e+11      -0.2710   687.8012 YES (existence)
+
+>> McDiarmid permits existence (doesn't prove or disprove) at M in:
+   [144, 720, 5040, 25200, 360360, 720720]
+>> Saved (total 0.6s)

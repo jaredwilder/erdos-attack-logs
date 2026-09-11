@@ -1,0 +1,56 @@
+>> EG203 R38: density theorem, M in [4, 12000]
+>> Precomputing universal candidate pool up to Pmax=300000...
+   2608 primes in universal pool
+>> Computing S(M) for all M in [4, M_MAX]...
+   M= 1000: |cand|=  5  S=0.3890  bound=0.9980
+   M= 2000: |cand|=  7  S=0.4540  bound=0.9990
+   M= 3000: |cand|= 16  S=0.7240  bound=0.9993
+   M= 4000: |cand|=  8  S=0.4542  bound=0.9995
+   M= 5000: |cand|=  5  S=0.3890  bound=0.9996
+   M= 6000: |cand|= 21  S=0.8115  bound=0.9997
+   M= 7000: |cand|= 10  S=0.4584  bound=0.9997
+   M= 8000: |cand|=  9  S=0.4549  bound=0.9998
+   M= 9000: |cand|= 23  S=0.8436  bound=0.9998
+   M=10000: |cand|=  7  S=0.4540  bound=0.9998
+   M=11000: |cand|=  9  S=0.4922  bound=0.9998
+   M=12000: |cand|= 25  S=0.8227  bound=0.9998
+>> Rigorous negative proven for 11994 M values in [4, 12000]
+>> First M where density bound FAILS (S(M) > 1 - 2/M): M = 5040
+   At M=5040: S=1.0214, |cand|=31, X_LB=-554399.0
+   Context (M, S(M), X_LB):
+     M= 5035: S=0.0105, X_LB=25074301.0  PROVEN
+     M= 5036: S=0.2500, X_LB=19010901.0  PROVEN
+     M= 5037: S=0.0441, X_LB=24243082.0  PROVEN
+     M= 5038: S=0.0913, X_LB=23053889.0  PROVEN
+     M= 5039: S=0.0002, X_LB=25376405.0  PROVEN
+     M= 5040: S=1.0214, X_LB=-554399.0  (weak)
+     M= 5041: S=0.0000, X_LB=25401600.0  PROVEN
+     M= 5042: S=0.0000, X_LB=25411681.0  PROVEN
+     M= 5043: S=0.0000, X_LB=25421764.0  PROVEN
+     M= 5044: S=0.2718, X_LB=18516525.0  PROVEN
+     M= 5045: S=0.0000, X_LB=25441936.0  PROVEN
+>> LARGEST M with RIGOROUS NEGATIVE (density bound): M = 12000
+   At M=12000: S=0.8227, X_LB=25512001.0
+>> Notable M (S(M) and X_LB):
+   M=    4: |cand|=  1  S=0.2500  X_LB=      5.0  PROVEN_NEG
+   M=    6: |cand|=  1  S=0.1667  X_LB=     19.0  PROVEN_NEG
+   M=   12: |cand|=  3  S=0.5000  X_LB=     49.0  PROVEN_NEG
+   M=   24: |cand|=  3  S=0.5000  X_LB=    241.0  PROVEN_NEG
+   M=   60: |cand|=  6  S=0.6500  X_LB=   1141.0  PROVEN_NEG
+   M=  144: |cand|=  9  S=0.7014  X_LB=   5905.0  PROVEN_NEG
+   M=  360: |cand|= 12  S=0.8000  X_LB=  25201.0  PROVEN_NEG
+   M=  720: |cand|= 15  S=0.8903  X_LB=  55441.0  PROVEN_NEG
+   M= 1440: |cand|= 16  S=0.9007  X_LB= 203041.0  PROVEN_NEG
+   M= 2520: |cand|= 23  S=0.9171  X_LB= 521641.0  PROVEN_NEG
+   M= 5040: |cand|= 31  S=1.0214  X_LB=-554399.0  (density bound insufficient)
+   M= 7560: |cand|= 33  S=0.9427  X_LB=3258361.0  PROVEN_NEG
+   M=10080: |cand|= 33  S=1.0319  X_LB=-3265919.0  (density bound insufficient)
+   M=12000: |cand|= 25  S=0.8227  X_LB=25512001.0  PROVEN_NEG
+
+================ R38 DENSITY THEOREM ================
+Theorem: X*(M) >= (M-1)^2 - M^2 * S(M)
+Rigorous negative proven for 11994 M values in [4, 12000]
+Maximum M with rigorous negative: M = 12000
+Bound first fails at: M = 5040
+Elapsed: 2.3s
+>> Saved

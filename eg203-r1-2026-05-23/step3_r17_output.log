@@ -1,0 +1,24 @@
+>> EG203 R17: verify R16 candidate m in extended boxes
+   baseline p=5 coset = 1
+   candidate m has 66 digits
+   m = 644131724376866732239257922922920156005659672232774615242240017643
+
+>> Testing primality in progressive boxes:
+   K_max= 10 (  100 cells): 0 primes found (0.0s)
+   K_max= 20 (  400 cells): 3 primes found (0.0s)
+     positions: [(9, 20), (12, 15), (19, 1)]
+   K_max= 30 (  900 cells): 7 primes found (0.0s)
+     positions: [(9, 20), (11, 29), (12, 15), (19, 1), (19, 25), (26, 10), (27, 15)]
+   K_max= 40 ( 1600 cells): 12 primes found (0.1s)
+     positions: [(2, 38), (9, 20), (11, 29), (12, 15), (19, 1), (19, 25), (23, 37), (26, 10), (27, 15), (28, 31)]...
+
+================ R17 RESULT ================
+Candidate m: greedy + swap p=5, c=1 -> c=3
+m has 66 digits
+  [1, 10]^2 (  100 cells): 0 primes
+  [1, 20]^2 (  400 cells): 3 primes
+  [1, 30]^2 (  900 cells): 7 primes
+  [1, 40]^2 ( 1600 cells): 12 primes
+VERDICT: m FAILS EG203 at K=40: 12 primes found.
+         Need different m or larger cover.
+>> Saved (total 13.0s)

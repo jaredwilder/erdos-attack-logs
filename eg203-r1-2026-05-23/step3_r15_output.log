@@ -1,0 +1,42 @@
+>> EG203 R15: explicit m from greedy CRT + primality test
+   M = 5040, K_max = 20 (so test (k, l) in [1, 20]x[1, 20] = 400 cells)
+>> Enumerating candidates and running greedy...
+   |candidates| = 31
+   greedy: 31 primes used, uncov = 7,181,051 cells (15.1s)
+>> Computing m via CRT...
+   m = 296329867923023988556065232134099613213158351259763837300818472989  (mod product = 869504641134606859207981726972051356981253302432526944853553861635)
+   m has 66 digits, M_lcm has 66 digits
+>> Verifying greedy cover via m...
+   p=5, coset c=1, (k,l)=(0,0): 2^k 3^l m + 1 mod p = 0  (should be 0)
+   p=7, coset c=3, (k,l)=(0,1): 2^k 3^l m + 1 mod p = 0  (should be 0)
+   p=11, coset c=2, (k,l)=(1,0): 2^k 3^l m + 1 mod p = 0  (should be 0)
+   p=13, coset c=3, (k,l)=(0,1): 2^k 3^l m + 1 mod p = 0  (should be 0)
+   p=19, coset c=8, (k,l)=(0,3): 2^k 3^l m + 1 mod p = 0  (should be 0)
+>> Testing primality of 2^k 3^l m + 1 for (k, l) in [1, K_max]^2...
+   tested 50/400  (0.0s)  cov=36  res_pr=1  res_co=13
+   tested 100/400  (0.0s)  cov=74  res_pr=2  res_co=24
+   tested 150/400  (0.0s)  cov=113  res_pr=3  res_co=34
+   tested 200/400  (0.0s)  cov=150  res_pr=4  res_co=46
+   tested 250/400  (0.0s)  cov=185  res_pr=5  res_co=60
+   tested 300/400  (0.0s)  cov=218  res_pr=5  res_co=77
+   tested 350/400  (0.0s)  cov=255  res_pr=5  res_co=90
+   tested 400/400  (0.0s)  cov=292  res_pr=5  res_co=103
+   Done: 400/400 cells tested (0.0s)
+
+================ R15 RESULT ================
+M = 5040, K_max = 20, total cells tested = 400
+Covered by greedy (known composite): 292
+Residual cells:
+  composite (with non-cover prime factor): 103
+  PRIME (refuting EG203 for this m): 5
+  Primes found at (k, l):
+    (k=1, l=6) -> 69-digit prime
+    (k=4, l=7) -> 71-digit prime
+    (k=8, l=6) -> 71-digit prime
+    (k=9, l=8) -> 72-digit prime
+    (k=12, l=15) -> 77-digit prime
+  residual prime rate: 0.0463 (5/108)
+
+VERDICT: m=296329867923023988556065232134099613213158351259763837300818472989 FAILS EG203 — at least 5 primes found in residual.
+         A different m (or larger cover) is needed.
+>> Saved (total 15.2s)

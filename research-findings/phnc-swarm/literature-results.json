@@ -1,0 +1,24 @@
+{
+  "results": [
+    {
+      "name": "phnc-cheb-brun-titchmarsh",
+      "latency": 19664,
+      "chars": 5559
+    },
+    {
+      "name": "phnc-hecke-zero-density",
+      "latency": 18218,
+      "chars": 5319
+    },
+    {
+      "name": "phnc-power-residue-deficit",
+      "latency": 25188,
+      "chars": 5948
+    },
+    {
+      "name": "phnc-multiplicatively-independent",
+      "latency": 24952,
+      "chars": 5413
+    }
+  ]
+}

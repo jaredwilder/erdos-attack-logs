@@ -1,0 +1,4 @@
+>> EG203 R32: full-torus verify at M=25200
+   |candidates| = 47
+   prime data built
+   sample 5/50: X=205052100, mean=209843846.4, std=9318123.5, min=201279063, max=226121464  (466.6s)

@@ -1,0 +1,26 @@
+>> EG203 R38: TIGHT-LB BnB at M=720
+>> 15 candidates: [5, 7, 11, 13, 17, 19, 31, 37, 41, 61, 73, 97, 181, 241, 577]
+>> S(M=720) = 0.8903, density INSUFFICIENT (S<1)
+   p=     5 (4 cosets, each covers 129241)
+   p=     7 (6 cosets, each covers 86041)
+   p=    11 (10 cosets, each covers 51625)
+   p=    13 (12 cosets, each covers 42901)
+   p=    17 (16 cosets, each covers 32266)
+   p=    19 (18 cosets, each covers 28721)
+   p=    31 (30 cosets, each covers 17113)
+   p=    37 (36 cosets, each covers 14341)
+   p=    41 (40 cosets, each covers 12835)
+   p=    61 (60 cosets, each covers 8557)
+   p=    73 (36 cosets, each covers 14261)
+   p=    97 (48 cosets, each covers 10771)
+   p=   181 (180 cosets, each covers 2861)
+   p=   241 (120 cosets, each covers 4285)
+   p=   577 (144 cosets, each covers 3581)
+>> Total enumeration space: 11,555,266,180,939,776,000,000
+>> Universe interior: 516961 (expect 516961)
+>> Order: [(5, 4), (7, 6), (11, 10), (13, 12), (17, 16), (19, 18), (31, 30), (37, 36), (73, 36), (41, 40), (97, 48), (61, 60), (241, 120), (577, 144), (181, 180)]
+   *** NEW BEST: X = 174668
+   *** NEW BEST: X = 174637
+   *** NEW BEST: X = 174545
+   *** NEW BEST: X = 174406
+   nodes=20,000 pruned=19,113 best_X=174406 depth=14 (63.7s)

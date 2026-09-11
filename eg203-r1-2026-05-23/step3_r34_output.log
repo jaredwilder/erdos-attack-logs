@@ -1,0 +1,3 @@
+>> EG203 R34: empirical verify at M=16800
+   |candidates| = 36
+   sample 5/30: X=107330606, mean=104797976.6, std=2551705.7, min=100456251, max=107355693  (148.4s)

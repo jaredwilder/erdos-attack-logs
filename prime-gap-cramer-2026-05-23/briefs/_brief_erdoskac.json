@@ -1,0 +1,8 @@
+{
+  "label": "erdos_kac_distribution_20260521",
+  "title": "Empirical structure of the Erdos-Kac theorem: the distribution and convergence rate of omega(n)",
+  "description": "The Erdos-Kac theorem states that omega(n), the number of DISTINCT prime factors of n, is asymptotically normally distributed: (omega(n) - log log n) / sqrt(log log n) converges to the standard normal as n grows. Investigate computationally and DECISIVELY: (1) compute omega(n) for all integers over successive ranges using a memory-bounded segmented factor-sieve; (2) measure the distribution of the normalised statistic and quantify the Gaussian fit (Kolmogorov-Smirnov distance, first four moments vs the normal 0,1,0,3); (3) measure the RATE of convergence to normality as the range grows and characterise the leading finite-size correction - in particular the third-moment skew and how it decays. This is a pure computational number-theory question: it is fully decidable by in-range computation, no external dataset is required, and the ranges needed are computationally tractable. Use a segmented sieve and keep memory bounded. Report the measured numbers with honest uncertainty; if a clean convergence law emerges, commit to it - do not hedge a result the computation actually establishes.",
+  "depth": "frontier",
+  "allowPaid": true,
+  "problemScope": "pure_science"
+}

@@ -1,0 +1,11 @@
+>> EG203 R8: LP relaxation upper bound on max-cover
+
+>> LP relaxation at L=144
+   |candidates| = 9
+   total cosets (x variables) = 320
+   interior cells = 20,449
+   Building sparse constraint matrix...
+   building (A) constraints (cell coverage)...
+   A_ub shape: (20458, 20769)  nnz: 204,810
+   build time: 0.1s
+   solving LP (HiGHS)...

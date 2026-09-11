@@ -1,0 +1,62 @@
+{
+  "L2": 25200,
+  "L3": 144,
+  "cand2_count": 82,
+  "cand3_count": 15,
+  "cov2": [
+    {
+      "p": 3,
+      "ord": 2,
+      "offset_a": 0,
+      "new_residues": 12600
+    },
+    {
+      "p": 5,
+      "ord": 4,
+      "offset_a": 1,
+      "new_residues": 6300
+    },
+    {
+      "p": 17,
+      "ord": 8,
+      "offset_a": 3,
+      "new_residues": 3150
+    },
+    {
+      "p": 257,
+      "ord": 16,
+      "offset_a": 7,
+      "new_residues": 1575
+    },
+    {
+      "p": 7,
+      "ord": 3,
+      "offset_a": 0,
+      "new_residues": 525
+    },
+    {
+      "p": 13,
+      "ord": 12,
+      "offset_a": 7,
+      "new_residues": 525
+    },
+    {
+      "p": 97,
+      "ord": 48,
+      "offset_a": 47,
+      "new_residues": 525
+    }
+  ],
+  "cov3": [
+    {
+      "p": 2,
+      "ord": 1,
+      "offset_a": 0,
+      "new_residues": 144
+    }
+  ],
+  "shared_primes": [],
+  "matches": [],
+  "collisions": [],
+  "verdict": "ALL_MATCH"
+}

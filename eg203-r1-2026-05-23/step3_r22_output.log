@@ -1,0 +1,11 @@
+>> EG203 R22: LP + ILP at M=144
+   |candidates| = 9
+   total coset variables (x) = 320
+   interior cells (y vars) = 20449
+   total variables = 20769
+>> Building cell-coverage constraint matrix...
+   cell-coverage matrix shape (20449, 20769), nnz 204,490 (0.1s)
+   prime-budget matrix shape (9, 20769)
+>> Solving LP relaxation (continuous)...
+   LP elapsed 120.1s, status: Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is Infeasible)
+>> Solving ILP (integer)...

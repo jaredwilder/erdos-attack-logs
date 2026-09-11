@@ -1,0 +1,7 @@
+>> EG203 R14: variance of coverage at M=5040, n_samples=200
+   |candidates| = 31  S = 1.0214  indep_pred = 0.6399
+>> Sampling 200 random coset assignments...
+   sample 20: cov = 0.668137  running_mean = 0.662051  std = 0.016494
+   sample 40: cov = 0.678509  running_mean = 0.661039  std = 0.015326
+   sample 60: cov = 0.677639  running_mean = 0.660485  std = 0.014262
+   sample 80: cov = 0.638935  running_mean = 0.661657  std = 0.013933

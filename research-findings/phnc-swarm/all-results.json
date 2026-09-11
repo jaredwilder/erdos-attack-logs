@@ -1,0 +1,43 @@
+{
+  "phase": "PHNC Swarm Attack",
+  "timestamp": "2026-05-12T21:02:03.385Z",
+  "total_time_ms": 81929,
+  "results": [
+    {
+      "persona": "iwaniec-phnc",
+      "model": "anthropic/claude-opus-4.7",
+      "latency": 45715,
+      "chars": 7751
+    },
+    {
+      "persona": "heath-brown-phnc",
+      "model": "~google/gemini-pro-latest",
+      "latency": 71886,
+      "chars": 1253
+    },
+    {
+      "persona": "bombieri-phnc",
+      "model": "anthropic/claude-opus-4.7",
+      "latency": 32478,
+      "chars": 5939
+    },
+    {
+      "persona": "murty-phnc",
+      "model": "deepseek/deepseek-v4-flash",
+      "latency": 81926,
+      "chars": 4320
+    },
+    {
+      "persona": "sarnak-phnc",
+      "model": "anthropic/claude-opus-4.7",
+      "latency": 39837,
+      "chars": 7412
+    },
+    {
+      "persona": "borg-phnc",
+      "model": "anthropic/claude-opus-4.7",
+      "latency": 74039,
+      "chars": 14028
+    }
+  ]
+}

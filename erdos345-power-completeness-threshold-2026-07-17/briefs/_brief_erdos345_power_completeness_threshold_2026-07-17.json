@@ -1,0 +1,50 @@
+{
+  "problem_id": "erdosproblems.com #345",
+  "title": "Is the sequence of completeness thresholds T(n^k) not eventually monotonic (infinitely many descents)?",
+  "statement_verbatim": "Let A be a complete sequence (all sufficiently large integers are a sum of distinct elements of A). Define T(A), the threshold of completeness, as the least integer m such that every n>=m lies in P(A) = { sums over finite subsets of A }. For A = { n^k : n=1,2,3,... } write T(n^k) for this threshold. Is it true that there are infinitely many k such that T(n^k) > T(n^{k+1})?",
+  "source": "T. F. Bloom, Erdos Problem #345, https://www.erdosproblems.com/345 (Erdos-Graham, 'Old and New Problems in Combinatorial Number Theory', 1980, p.55). Underlying sequence = OEIS A001661 ('Largest number not the sum of distinct positive n-th powers', a.k.a. anti-Waring numbers).",
+  "date_of_attempt": "2026-07-17",
+  "session_context": "6th distinct problem attempted this session. Prior 5 today: EG#411/EG#203 (Graham/Alspach sequenceability), Erdos #950 (prime reciprocal sums, refuted), Erdos #835 (Johnson-graph coloring / Steiner S(4,5,21)), Erdos #552/#85 (Ramsey R(C4,Sn) monotonicity check to n~2,000,000), general closure-theorem sweep across 8 Graham/Alspach primes. This attempt picks a genuinely different flavor: additive number theory / representation of integers as sums of distinct powers (Waring-adjacent, 'anti-Waring' / complete-sequence threshold problem), not sequenceability, not analytic prime-reciprocal sums, not design theory, not Ramsey theory.",
+  "candidates_rejected_before_this_one": [
+    {
+      "candidate": "Erdos Problem #7 -- is there a distinct covering system all of whose moduli are odd?",
+      "tag_on_site": "VERIFIABLE, $25 bounty (Erdos) / $2000 bounty (Selfridge, raised from $300)",
+      "why_rejected": "Too deep and too crowded. Active, serious literature: Hough-Nielsen 2019 proved a modulus must be divisible by 2 or 3; Balister-Bollobas-Morris-Sahasrabudhe-Tiba 2022 (BBMST22) resolved the stronger squarefree-odd variant (answer: no) and proved any odd covering system's LCM must be divisible by 9 or 15. Selfridge's $2000 explicit-construction bounty has stood since the 1960s-70s despite serious computer search by specialists (Filaseta-Ford-Konyagin and others). A from-scratch session-scale search would be redundant with decades of dedicated sieve-theoretic computer search by the actual researchers who set the bounty. 21 forum comments, 2 users flag 'looks difficult', 0 flag 'tractable'."
+    },
+    {
+      "candidate": "Erdos Problems #14 / #30 / #39 -- Sidon set constructions and B_2[g]-set density bounds",
+      "tag_on_site": "OPEN, $1000 bounty on #30",
+      "why_rejected": "Too deep and too crowded -- literally active professional research. #30's forum 'currently working on this problem' list includes Terence Tao. Current world-record bounds are from a 2025 paper (Carter-Hunter-O'Bryant), i.e. the frontier moved within the last few months of Erdos-problem-tracking history. Closing any gap here requires sophisticated analytic-combinatorics machinery (Fourier/large-sieve methods refining 80-year-old Erdos-Turan bounds), not a session-scale computation or elementary argument."
+    },
+    {
+      "candidate": "Erdos Problem #701 -- Chvatal's conjecture (downward-closed set families: some element x maximizes intersecting-subfamily size among sets containing x)",
+      "tag_on_site": "OPEN (combinatorics / intersecting family)",
+      "why_rejected": "Kept as a live backup candidate, not rejected on depth grounds -- it is a real extremal-set-theory option with a genuine finite-computation angle (brute-force verification across all downward-closed families on small ground sets, feasible up to n~6-7 via Dedekind-number-scale enumeration). Deprioritized in favor of #345 because #345 has independently-checkable PUBLISHED NUMERIC VALUES (OEIS A001661) that let this attempt do real validated computation against a known ground truth before pushing the frontier, which is a stronger evidentiary standard than 'no small counterexample found in a fresh brute-force sweep' for a 50-year-old conjecture already checked computationally by others."
+    },
+    {
+      "candidate": "Erdos Problem #348 -- for which 0<=m<n does a complete sequence exist that survives removal of any m elements but not any n (case m=2,n=3 open)",
+      "tag_on_site": "OPEN (complete sequences)",
+      "why_rejected": "Genuinely tractable-looking (construction-search flavor) but currently has two other forum users ('SSD117', 'Sprite144') actively marked 'currently working on this problem' as of the page's last edit -- avoided to not duplicate live external effort on the same specific sub-case."
+    }
+  ],
+  "why_this_problem": [
+    "Distinct flavor from all 5 problems attempted earlier today: additive number theory / representation of integers as sums of DISTINCT powers (anti-Waring / complete-sequence-threshold), not sequenceability, not analytic prime-reciprocal-sum number theory, not block-design/Steiner-system extremal set theory, not Ramsey theory.",
+    "Has a REAL, independently-reproducible computational core: T(n^k) = a(k) in OEIS A001661 has EXACT published values for k=2..8, letting this attempt validate its own from-scratch solver against known ground truth before doing anything else -- directly satisfying 'validated against known small cases first'.",
+    "The frontier is genuinely open in a strong sense: a(9) is NOT exactly known even in the published literature as of 2026-07-17 (only lower bounds, most recently Michael J. Wiener 2023, a(9) >= 1.55e17) -- this is not a problem where the 'hard part' was solved decades ago and only trivia remains; the exact-value frontier of the underlying sequence is presently open research.",
+    "The specific Erdos conjecture (infinitely many k with a(k) > a(k+1)) is honestly unresolvable by finite computation (it is an infinitary statement), matching this session's established practice of treating a precisely characterized open frontier as a legitimate real outcome -- but unlike a pure literature summary, this attempt performs genuine independent computation (a from-scratch subset-sum/bitset solver, not a citation) to reproduce the known terms and empirically characterize the monotonicity record before writing up the honest state of the general conjecture."
+  ],
+  "planned_method": [
+    "1. Implement a from-scratch bitset (Python big-int, dp |= dp << power) subset-sum solver for 'is N a sum of distinct k-th powers of positive integers'.",
+    "2. Reproduce a(2)=128, a(3)=12758, a(4)=5134240, a(5)=67898771 exactly, independently, from scratch -- validation against known small cases.",
+    "3. Attempt a(6)=11146309947 (Fuller & Nichols 2015/2017) if session memory/time budget allows (~1.4GB bitset) -- reproduce or honestly report infeasibility.",
+    "4. Do NOT attempt a(7) (766834015734, ~96GB bitset) or a(8) (4968618780985762, ~620TB) naively -- clearly outside a single-session, single-machine budget; cite published values instead of fabricating a run.",
+    "5. Tabulate a(2)..a(8) plus published bounds for a(9)..a(16) and report the empirical monotonicity record (how many of the 6-7 known consecutive-k transitions are increases vs decreases) as real evidence bearing on (but not resolving) the Erdos conjecture.",
+    "6. Give a precise, literature-grounded statement of why the general 'infinitely many descents' question resists both computation (needs k -> infinity) and current theory (no known closed-form/asymptotic growth formula for a(k) tight enough to predict ordering for large k)."
+  ],
+  "compliance": [
+    "No Lean build / EG411Formal / EG203Formal / erdosfire touched.",
+    "No git-mutating commands run.",
+    "No UNIVERSAL_LAW/cancer/* touched.",
+    "handspun_guard.py does not apply (pure combinatorial-number-theory Python, no sklearn/statsmodels/rdkit, and this directory is outside oracle/reality/**, oracle/scripts/**, and scratchpad/**)."
+  ]
+}

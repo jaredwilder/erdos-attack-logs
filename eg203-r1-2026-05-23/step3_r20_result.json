@@ -1,0 +1,29 @@
+{
+  "M": 12252240,
+  "test_K": 50,
+  "n_candidates": 179,
+  "baseline_primes": 4,
+  "baseline_positions": [
+    [
+      3,
+      18
+    ],
+    [
+      17,
+      2
+    ],
+    [
+      18,
+      47
+    ],
+    [
+      22,
+      34
+    ]
+  ],
+  "best_primes": 0,
+  "best_description": "swap p=23 c 9->2",
+  "best_positions": [],
+  "best_m_digits": 646,
+  "elapsed_sec": 1768.9058375358582
+}

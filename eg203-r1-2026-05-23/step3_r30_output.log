@@ -1,0 +1,6 @@
+>> EG203 R30: critical M mapping (sub-G transition)
+   M=     5,040: |cand|= 31, S=1.0214, mu=8.5149e+06, sigma=3.0462e+05, mu/sigma=27.95, log(prod_p)=151.83, sub-G exp=390.68, E[#X=0]: REJECTS (log=-238.85)  (0.9s)
+   M=    25,200: |cand|= 47, S=1.0656, mu=2.0310e+08, sigma=8.8421e+06, mu/sigma=22.97, log(prod_p)=277.00, sub-G exp=263.79, E[#X=0]: PERMITS (log=13.21)  (5.1s)
+   M=    27,720: |cand|= 42, S=1.0564, mu=2.4776e+08, sigma=8.0416e+06, mu/sigma=30.81, log(prod_p)=234.82, sub-G exp=474.63, E[#X=0]: REJECTS (log=-239.81)  (2.5s)
+   M=    55,440: |cand|= 54, S=1.1630, mu=8.9844e+08, sigma=3.7540e+07, mu/sigma=23.93, log(prod_p)=320.09, sub-G exp=286.39, E[#X=0]: PERMITS (log=33.7)  (4.2s)
+   M=   110,880: |cand|= 59, S=1.1776, mu=3.5203e+09, sigma=1.1525e+08, mu/sigma=30.54, log(prod_p)=357.54, sub-G exp=466.46, E[#X=0]: REJECTS (log=-108.91)  (5.9s)

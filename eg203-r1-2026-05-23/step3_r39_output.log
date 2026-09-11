@@ -1,0 +1,137 @@
+>> R39: extended density theorem, M in [4, 100,000], Pmax=500,000
+>> Building universal prime pool...
+   processed 10000 primes (0.3s), pool=9764
+   processed 20000 primes (0.7s), pool=13277
+   processed 30000 primes (1.2s), pool=14572
+   processed 40000 primes (1.8s), pool=15406
+>> Pool size: 15504 primes after pool build
+>> Computing S(M) for M in [4, M_MAX]...
+   added 1/15504 primes' contributions (1.9s)
+   added 201/15504 primes' contributions (2.0s)
+   added 401/15504 primes' contributions (2.0s)
+   added 601/15504 primes' contributions (2.0s)
+   added 801/15504 primes' contributions (2.0s)
+   added 1001/15504 primes' contributions (2.0s)
+   added 1201/15504 primes' contributions (2.0s)
+   added 1401/15504 primes' contributions (2.0s)
+   added 1601/15504 primes' contributions (2.0s)
+   added 1801/15504 primes' contributions (2.0s)
+   added 2001/15504 primes' contributions (2.0s)
+   added 2201/15504 primes' contributions (2.0s)
+   added 2401/15504 primes' contributions (2.0s)
+   added 2601/15504 primes' contributions (2.0s)
+   added 2801/15504 primes' contributions (2.0s)
+   added 3001/15504 primes' contributions (2.0s)
+   added 3201/15504 primes' contributions (2.0s)
+   added 3401/15504 primes' contributions (2.0s)
+   added 3601/15504 primes' contributions (2.0s)
+   added 3801/15504 primes' contributions (2.0s)
+   added 4001/15504 primes' contributions (2.0s)
+   added 4201/15504 primes' contributions (2.0s)
+   added 4401/15504 primes' contributions (2.0s)
+   added 4601/15504 primes' contributions (2.0s)
+   added 4801/15504 primes' contributions (2.0s)
+   added 5001/15504 primes' contributions (2.0s)
+   added 5201/15504 primes' contributions (2.0s)
+   added 5401/15504 primes' contributions (2.0s)
+   added 5601/15504 primes' contributions (2.0s)
+   added 5801/15504 primes' contributions (2.0s)
+   added 6001/15504 primes' contributions (2.0s)
+   added 6201/15504 primes' contributions (2.0s)
+   added 6401/15504 primes' contributions (2.0s)
+   added 6601/15504 primes' contributions (2.0s)
+   added 6801/15504 primes' contributions (2.0s)
+   added 7001/15504 primes' contributions (2.0s)
+   added 7201/15504 primes' contributions (2.0s)
+   added 7401/15504 primes' contributions (2.0s)
+   added 7601/15504 primes' contributions (2.0s)
+   added 7801/15504 primes' contributions (2.0s)
+   added 8001/15504 primes' contributions (2.0s)
+   added 8201/15504 primes' contributions (2.0s)
+   added 8401/15504 primes' contributions (2.0s)
+   added 8601/15504 primes' contributions (2.0s)
+   added 8801/15504 primes' contributions (2.0s)
+   added 9001/15504 primes' contributions (2.0s)
+   added 9201/15504 primes' contributions (2.0s)
+   added 9401/15504 primes' contributions (2.0s)
+   added 9601/15504 primes' contributions (2.0s)
+   added 9801/15504 primes' contributions (2.0s)
+   added 10001/15504 primes' contributions (2.0s)
+   added 10201/15504 primes' contributions (2.0s)
+   added 10401/15504 primes' contributions (2.0s)
+   added 10601/15504 primes' contributions (2.0s)
+   added 10801/15504 primes' contributions (2.0s)
+   added 11001/15504 primes' contributions (2.0s)
+   added 11201/15504 primes' contributions (2.0s)
+   added 11401/15504 primes' contributions (2.0s)
+   added 11601/15504 primes' contributions (2.0s)
+   added 11801/15504 primes' contributions (2.0s)
+   added 12001/15504 primes' contributions (2.0s)
+   added 12201/15504 primes' contributions (2.0s)
+   added 12401/15504 primes' contributions (2.0s)
+   added 12601/15504 primes' contributions (2.0s)
+   added 12801/15504 primes' contributions (2.0s)
+   added 13001/15504 primes' contributions (2.0s)
+   added 13201/15504 primes' contributions (2.0s)
+   added 13401/15504 primes' contributions (2.0s)
+   added 13601/15504 primes' contributions (2.0s)
+   added 13801/15504 primes' contributions (2.0s)
+   added 14001/15504 primes' contributions (2.0s)
+   added 14201/15504 primes' contributions (2.0s)
+   added 14401/15504 primes' contributions (2.0s)
+   added 14601/15504 primes' contributions (2.0s)
+   added 14801/15504 primes' contributions (2.0s)
+   added 15001/15504 primes' contributions (2.0s)
+   added 15201/15504 primes' contributions (2.0s)
+   added 15401/15504 primes' contributions (2.0s)
+>> Identifying exceptions (S(M) > 1 - 2/M)...
+>> 43 exception M in [4, 100000]. Proven negative: 99954
+
+>> All exception M values:
+   M=   5040  S=1.0214  n_divisors(M)= 60
+   M=   7920  S=1.0255  n_divisors(M)= 60
+   M=  10080  S=1.0319  n_divisors(M)= 72
+   M=  15120  S=1.0471  n_divisors(M)= 80
+   M=  15840  S=1.0400  n_divisors(M)= 72
+   M=  18480  S=1.0158  n_divisors(M)= 80
+   M=  20160  S=1.0367  n_divisors(M)= 84
+   M=  23760  S=1.0485  n_divisors(M)= 80
+   M=  25200  S=1.0656  n_divisors(M)= 90
+   M=  27720  S=1.0564  n_divisors(M)= 96
+   M=  30240  S=1.0580  n_divisors(M)= 96
+   M=  31680  S=1.0419  n_divisors(M)= 84
+   M=  35280  S=1.0325  n_divisors(M)= 90
+   M=  36960  S=1.0300  n_divisors(M)= 96
+   M=  39600  S=1.0662  n_divisors(M)= 90
+   M=  40320  S=1.0411  n_divisors(M)= 96
+   M=  41580  S=1.0190  n_divisors(M)= 96
+   M=  45360  S=1.0605  n_divisors(M)=100
+   M=  46800  S=1.0050  n_divisors(M)= 90
+   M=  47520  S=1.0634  n_divisors(M)= 96
+   M=  50400  S=1.0766  n_divisors(M)=108
+   M=  51480  S=1.0069  n_divisors(M)= 96
+   M=  55440  S=1.1630  n_divisors(M)=120
+   M=  60480  S=1.0633  n_divisors(M)=112
+   M=  63360  S=1.0468  n_divisors(M)= 96
+   M=  65520  S=1.1035  n_divisors(M)=120
+   M=  69300  S=1.0380  n_divisors(M)=108
+   M=  70560  S=1.0438  n_divisors(M)=108
+   M=  71280  S=1.0626  n_divisors(M)=100
+   M=  73920  S=1.0331  n_divisors(M)=112
+   M=  75600  S=1.0915  n_divisors(M)=120
+   M=  79200  S=1.0812  n_divisors(M)=108
+   M=  80640  S=1.0459  n_divisors(M)=108
+   M=  83160  S=1.0846  n_divisors(M)=128
+   M=  85680  S=1.0804  n_divisors(M)=120
+   M=  87120  S=1.0342  n_divisors(M)= 90
+   M=  90720  S=1.0715  n_divisors(M)=120
+   M=  92400  S=1.0579  n_divisors(M)=120
+   M=  93600  S=1.0167  n_divisors(M)=108
+   M=  95040  S=1.0658  n_divisors(M)=112
+   M=  95760  S=1.0506  n_divisors(M)=120
+   M=  97020  S=1.0084  n_divisors(M)=108
+   M=  98280  S=1.0235  n_divisors(M)=128
+
+>> Avg gap between exceptions: 2220
+>> Largest M with rigorous negative: M = 100000
+>> Saved. Elapsed: 2.0s

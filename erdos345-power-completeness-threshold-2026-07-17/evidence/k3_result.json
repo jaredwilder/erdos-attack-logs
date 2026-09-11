@@ -1,0 +1,15 @@
+{
+  "power": 3,
+  "bound": 15000,
+  "max_base_used": 24,
+  "gap_to_next_unused_power": 1801,
+  "candidate_largest_non_representable": 12758,
+  "run_certificate_length_required": 1801,
+  "run_certificate_length_found": 1801,
+  "run_certificate_satisfied": true,
+  "dp_bit_length": 15001,
+  "build_seconds": 0.0,
+  "total_seconds": 0.0,
+  "published_value": 12758,
+  "matches_published": true
+}

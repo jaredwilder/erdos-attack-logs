@@ -1,0 +1,137 @@
+>> R42: extended density theorem, M in [4, 1,000,000], Pmax=1,500,000
+>> Building universal prime pool...
+   50000 primes processed, pool=49999  (2.3s)
+   100000 primes processed, pool=87041  (6.1s)
+   Pool: 92686 primes
+>> Computing S(M) for all M in [4, M_MAX]...
+   0/92686 primes contributed  (7.4s)
+   1000/92686 primes contributed  (7.7s)
+   2000/92686 primes contributed  (7.8s)
+   3000/92686 primes contributed  (7.8s)
+   4000/92686 primes contributed  (7.8s)
+   5000/92686 primes contributed  (7.8s)
+   6000/92686 primes contributed  (7.8s)
+   7000/92686 primes contributed  (7.8s)
+   8000/92686 primes contributed  (7.8s)
+   9000/92686 primes contributed  (7.8s)
+   10000/92686 primes contributed  (7.8s)
+   11000/92686 primes contributed  (7.8s)
+   12000/92686 primes contributed  (7.8s)
+   13000/92686 primes contributed  (7.8s)
+   14000/92686 primes contributed  (7.8s)
+   15000/92686 primes contributed  (7.8s)
+   16000/92686 primes contributed  (7.8s)
+   17000/92686 primes contributed  (7.8s)
+   18000/92686 primes contributed  (7.8s)
+   19000/92686 primes contributed  (7.8s)
+   20000/92686 primes contributed  (7.8s)
+   21000/92686 primes contributed  (7.8s)
+   22000/92686 primes contributed  (7.8s)
+   23000/92686 primes contributed  (7.8s)
+   24000/92686 primes contributed  (7.8s)
+   25000/92686 primes contributed  (7.8s)
+   26000/92686 primes contributed  (7.8s)
+   27000/92686 primes contributed  (7.8s)
+   28000/92686 primes contributed  (7.8s)
+   29000/92686 primes contributed  (7.8s)
+   30000/92686 primes contributed  (7.8s)
+   31000/92686 primes contributed  (7.9s)
+   32000/92686 primes contributed  (7.9s)
+   33000/92686 primes contributed  (7.9s)
+   34000/92686 primes contributed  (7.9s)
+   35000/92686 primes contributed  (7.9s)
+   36000/92686 primes contributed  (7.9s)
+   37000/92686 primes contributed  (7.9s)
+   38000/92686 primes contributed  (7.9s)
+   39000/92686 primes contributed  (7.9s)
+   40000/92686 primes contributed  (7.9s)
+   41000/92686 primes contributed  (7.9s)
+   42000/92686 primes contributed  (7.9s)
+   43000/92686 primes contributed  (7.9s)
+   44000/92686 primes contributed  (7.9s)
+   45000/92686 primes contributed  (7.9s)
+   46000/92686 primes contributed  (7.9s)
+   47000/92686 primes contributed  (7.9s)
+   48000/92686 primes contributed  (7.9s)
+   49000/92686 primes contributed  (7.9s)
+   50000/92686 primes contributed  (7.9s)
+   51000/92686 primes contributed  (7.9s)
+   52000/92686 primes contributed  (7.9s)
+   53000/92686 primes contributed  (7.9s)
+   54000/92686 primes contributed  (7.9s)
+   55000/92686 primes contributed  (7.9s)
+   56000/92686 primes contributed  (7.9s)
+   57000/92686 primes contributed  (7.9s)
+   58000/92686 primes contributed  (7.9s)
+   59000/92686 primes contributed  (7.9s)
+   60000/92686 primes contributed  (7.9s)
+   61000/92686 primes contributed  (7.9s)
+   62000/92686 primes contributed  (7.9s)
+   63000/92686 primes contributed  (7.9s)
+   64000/92686 primes contributed  (7.9s)
+   65000/92686 primes contributed  (7.9s)
+   66000/92686 primes contributed  (7.9s)
+   67000/92686 primes contributed  (7.9s)
+   68000/92686 primes contributed  (7.9s)
+   69000/92686 primes contributed  (7.9s)
+   70000/92686 primes contributed  (7.9s)
+   71000/92686 primes contributed  (7.9s)
+   72000/92686 primes contributed  (7.9s)
+   73000/92686 primes contributed  (7.9s)
+   74000/92686 primes contributed  (7.9s)
+   75000/92686 primes contributed  (7.9s)
+   76000/92686 primes contributed  (7.9s)
+   77000/92686 primes contributed  (7.9s)
+   78000/92686 primes contributed  (7.9s)
+   79000/92686 primes contributed  (7.9s)
+   80000/92686 primes contributed  (7.9s)
+   81000/92686 primes contributed  (7.9s)
+   82000/92686 primes contributed  (7.9s)
+   83000/92686 primes contributed  (7.9s)
+   84000/92686 primes contributed  (7.9s)
+   85000/92686 primes contributed  (7.9s)
+   86000/92686 primes contributed  (7.9s)
+   87000/92686 primes contributed  (7.9s)
+   88000/92686 primes contributed  (7.9s)
+   89000/92686 primes contributed  (7.9s)
+   90000/92686 primes contributed  (7.9s)
+   91000/92686 primes contributed  (7.9s)
+   92000/92686 primes contributed  (7.9s)
+   S array built (7.9s)
+>> Identifying exceptions...
+>> Total M: 999,997
+>> Exception M: 540
+>> Rigorous negative: 999,457  (99.9460%)
+>> Of 540 exceptions: 198 are multiples of 5040, 342 are NOT
+>> Multiples of 2520: 243
+>> Multiples of 720: 367
+>> Multiples of 840: 292
+>> Multiples of 5040: 198
+>> Multiples of 7560: 87
+>> Multiples of 7920: 126
+>> First 20 exceptions: [5040, 7920, 10080, 15120, 15840, 18480, 20160, 23760, 25200, 27720, 30240, 31680, 35280, 36960, 39600, 40320, 41580, 45360, 46800, 47520]
+>> Last 20 exceptions: [958320, 960960, 962640, 966240, 967680, 970200, 972720, 974160, 977760, 978120, 979440, 982080, 982800, 984060, 985320, 987840, 990000, 992880, 993600, 997920]
+>> First 10 non-5040-multiple exceptions: [7920, 15840, 18480, 23760, 27720, 31680, 36960, 39600, 41580, 46800]
+   M=7920: S=1.0255, divisors=60
+   M=15840: S=1.0400, divisors=72
+   M=18480: S=1.0158, divisors=80
+   M=23760: S=1.0485, divisors=80
+   M=27720: S=1.0564, divisors=96
+>> Exception density per 100K interval:
+   [      0, 100,000):  43 exceptions
+   [100,000, 200,000):  49 exceptions
+   [200,000, 300,000):  57 exceptions
+   [300,000, 400,000):  52 exceptions
+   [400,000, 500,000):  54 exceptions
+   [500,000, 600,000):  60 exceptions
+   [600,000, 700,000):  56 exceptions
+   [700,000, 800,000):  59 exceptions
+   [800,000, 900,000):  61 exceptions
+   [900,000, 1,000,000):  49 exceptions
+
+================ R42 RESULT ================
+M_max = 1,000,000
+Rigorous negative: 999,457 of 999,997  (99.94600%)
+Exceptions: 540  (0.05400%)
+All exceptions are multiples of 5040: False
+Elapsed: 7.9s

@@ -1,0 +1,20 @@
+>> EG203 R18: m search at M=720720, box [1, 30]^2
+>> Enumerating candidates...
+   |candidates| = 97
+>> Sample-greedy assignment...
+   assigned 97 primes (2.6s)
+   baseline m has 299 digits
+>> Testing baseline primality in [1, 30]^2...
+   baseline: 4 primes in 900 cells (0.8s)
+     first 10 prime positions: [(2, 10), (6, 5), (6, 16), (30, 25)]
+>> 1-swap search over SMALLEST primes (lowest lcm)...
+   NEW BEST: swap p=5 c 3->1  primes=1  (0.8s)
+   NEW BEST: swap p=7 c 6->5  primes=0  (6.0s)
+   tested 160 1-swap variations (125.5s)
+
+================ R18 RESULT ================
+M = 720720, |candidates| = 97, box = [1, 30]^2 = 900 cells
+baseline (sample-greedy): 4 primes
+best after 1-swap search: 0 primes (swap p=7 c 6->5)
+ZERO PRIMES — m candidate passes 900-cell test!
+>> Saved (total 129.0s)

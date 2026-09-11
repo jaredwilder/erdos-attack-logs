@@ -1,0 +1,25 @@
+>> EG203 R31: Gaussian-Method Conditional Theorem
+
+THEOREM (conditional on Gaussian X):
+  If log(prod_primes at M) > mu^2/(2*sigma^2), then EG203 holds at M.
+
+  M=       144: |cand|=9, mu/sigma=28.46, log(prod_p)=30.73, sub-G exp=404.98, log E[#X=0]=-378.51  EG203 LIKELY FAILS
+  M=       720: |cand|=15, mu/sigma=28.04, log(prod_p)=55.07, sub-G exp=393.15, log E[#X=0]=-342.33  EG203 LIKELY FAILS
+  M=     5,040: |cand|=31, mu/sigma=25.51, log(prod_p)=151.83, sub-G exp=325.44, log E[#X=0]=-177.77  EG203 LIKELY FAILS
+  M=    25,200: |cand|=47, mu/sigma=22.97, log(prod_p)=277.00, sub-G exp=263.80, log E[#X=0]=9.15  EG203 LIKELY HOLDS
+  M=    27,720: |cand|=42, mu/sigma=30.81, log(prod_p)=234.82, sub-G exp=474.62, log E[#X=0]=-244.15  EG203 LIKELY FAILS
+  M=    55,440: |cand|=54, mu/sigma=23.93, log(prod_p)=320.09, sub-G exp=286.39, log E[#X=0]=29.61  EG203 LIKELY HOLDS
+  M=   110,880: |cand|=59, mu/sigma=30.54, log(prod_p)=357.54, sub-G exp=466.50, log E[#X=0]=-113.29  EG203 LIKELY FAILS
+
+================ R31 CONDITIONAL THEOREM ================
+Traceback (most recent call last):
+  File "C:\Users\jared\Local Sites\woocommerce-enterprise\oracle\runs\eg203_r1_20260523\step3_r31_conditional.py", line 113, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\jared\Local Sites\woocommerce-enterprise\oracle\runs\eg203_r1_20260523\step3_r31_conditional.py", line 92, in main
+    print("Under Gaussian-method (empirically supported by kurtosis \u2248 0 at M=720, 5040):", flush=True)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jared\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2248' in position 57: character maps to <undefined>

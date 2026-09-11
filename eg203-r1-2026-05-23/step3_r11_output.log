@@ -1,0 +1,257 @@
+>> EG203 R11: sampling-based coverage at large M
+
+>> M = 25,200
+   |candidates| = 47  S(M)=1.0656  indep_pred=0.6555
+   trajectory pred: greedy = 1-exp(-S) + 0.077 = 0.7325
+   sample size: 500,000
+   precomputing per-prime sample coset labels...
+   iter   1: p=      5 (lcm=   4) c=     4  new_sample= 125389  est_cov=0.2508
+   iter   2: p=      7 (lcm=   6) c=     5  new_sample=  62765  est_cov=0.3763
+   iter   3: p=     11 (lcm=  10) c=     6  new_sample=  33480  est_cov=0.4433
+   iter   4: p=     13 (lcm=  12) c=     1  new_sample=  24326  est_cov=0.4919
+   iter   5: p=     19 (lcm=  18) c=     3  new_sample=  20554  est_cov=0.5330
+   iter   6: p=     17 (lcm=  16) c=     2  new_sample=  18972  est_cov=0.5710
+   iter   7: p=     29 (lcm=  28) c=    21  new_sample=   9987  est_cov=0.5909
+   iter   8: p=     37 (lcm=  36) c=     1  new_sample=   8069  est_cov=0.6071
+   iter   9: p=     31 (lcm=  30) c=     1  new_sample=   7753  est_cov=0.6226
+   iter  10: p=     41 (lcm=  40) c=    39  new_sample=   7020  est_cov=0.6366
+   iter  11: p=     73 (lcm=  36) c=    18  new_sample=   6598  est_cov=0.6498
+   iter  12: p=     97 (lcm=  48) c=    35  new_sample=   6382  est_cov=0.6626
+   iter  13: p=     43 (lcm=  42) c=     3  new_sample=   5778  est_cov=0.6741
+   iter  14: p=     71 (lcm=  35) c=    49  new_sample=   5023  est_cov=0.6842
+   iter  15: p=     61 (lcm=  60) c=    49  new_sample=   3285  est_cov=0.6908
+   iter  16: p=    241 (lcm= 120) c=    49  new_sample=   2486  est_cov=0.6957
+   iter  17: p=    601 (lcm=  75) c=   256  new_sample=   2315  est_cov=0.7004
+   iter  18: p=    101 (lcm= 100) c=    26  new_sample=   2125  est_cov=0.7046
+   iter  19: p=    113 (lcm= 112) c=    95  new_sample=   1707  est_cov=0.7080
+   iter  20: p=    577 (lcm= 144) c=   317  new_sample=   1555  est_cov=0.7111
+   iter  21: p=    337 (lcm= 168) c=   211  new_sample=   1400  est_cov=0.7139
+   iter  22: p=    127 (lcm= 126) c=    98  new_sample=   1374  est_cov=0.7167
+   iter  23: p=    151 (lcm= 150) c=    94  new_sample=   1319  est_cov=0.7193
+   iter  24: p=    181 (lcm= 180) c=   108  new_sample=   1302  est_cov=0.7219
+   iter  25: p=    211 (lcm= 210) c=    32  new_sample=   1191  est_cov=0.7243
+   iter  26: p=   1201 (lcm= 300) c=  1054  new_sample=   1030  est_cov=0.7264
+   iter  27: p=    281 (lcm= 280) c=    18  new_sample=    656  est_cov=0.7277
+   iter  28: p=    421 (lcm= 420) c=   165  new_sample=    559  est_cov=0.7288
+   iter  29: p=    673 (lcm= 336) c=   194  new_sample=    542  est_cov=0.7299
+   iter  30: p=    401 (lcm= 400) c=   198  new_sample=    512  est_cov=0.7309
+   iter  31: p=   1801 (lcm= 450) c=   576  new_sample=    450  est_cov=0.7318
+   iter  32: p=   1009 (lcm= 504) c=   791  new_sample=    433  est_cov=0.7327
+   iter  33: p=    631 (lcm= 630) c=   443  new_sample=    392  est_cov=0.7335
+   iter  34: p=    701 (lcm= 700) c=    86  new_sample=    304  est_cov=0.7341
+   iter  35: p=   2017 (lcm=1008) c=   739  new_sample=    231  est_cov=0.7345
+   iter  36: p=   4801 (lcm=1200) c=   745  new_sample=    229  est_cov=0.7350
+   iter  37: p=   1051 (lcm=1050) c=   871  new_sample=    199  est_cov=0.7354
+   iter  38: p=  55201 (lcm=1200) c= 24360  new_sample=    179  est_cov=0.7357
+   iter  39: p=   2521 (lcm=1260) c=   448  new_sample=    169  est_cov=0.7361
+   iter  40: p=  13441 (lcm=1680) c=  4806  new_sample=    159  est_cov=0.7364
+   iter  41: p=   3361 (lcm=1680) c=  3224  new_sample=    151  est_cov=0.7367
+   iter  42: p=   4201 (lcm=2100) c=  1341  new_sample=    138  est_cov=0.7370
+   iter  43: p=   6301 (lcm=2100) c=  1218  new_sample=    123  est_cov=0.7372
+   iter  44: p= 110251 (lcm=3150) c= 36531  new_sample=     88  est_cov=0.7374
+   iter  45: p=   2801 (lcm=2800) c=  1035  new_sample=     84  est_cov=0.7376
+   iter  46: p=  14401 (lcm=3600) c=  2124  new_sample=     72  est_cov=0.7377
+   iter  47: p=  12601 (lcm=6300) c=  5679  new_sample=     60  est_cov=0.7378
+   sample-greedy coverage est = 0.737830  (3.8s)
+
+>> M = 360,360
+   |candidates| = 82  S(M)=1.1403  indep_pred=0.6803
+   trajectory pred: greedy = 1-exp(-S) + 0.077 = 0.7573
+   sample size: 500,000
+   precomputing per-prime sample coset labels...
+   iter   1: p=      5 (lcm=   4) c=     2  new_sample= 125388  est_cov=0.2508
+   iter   2: p=      7 (lcm=   6) c=     2  new_sample=  62713  est_cov=0.3762
+   iter   3: p=     11 (lcm=  10) c=     6  new_sample=  33540  est_cov=0.4433
+   iter   4: p=     23 (lcm=  11) c=    12  new_sample=  25645  est_cov=0.4946
+   iter   5: p=     13 (lcm=  12) c=     9  new_sample=  22193  est_cov=0.5390
+   iter   6: p=     19 (lcm=  18) c=     5  new_sample=  18579  est_cov=0.5761
+   iter   7: p=     29 (lcm=  28) c=     4  new_sample=   9780  est_cov=0.5957
+   iter   8: p=     31 (lcm=  30) c=    13  new_sample=   8291  est_cov=0.6123
+   iter   9: p=     37 (lcm=  36) c=    30  new_sample=   7131  est_cov=0.6265
+   iter  10: p=     73 (lcm=  36) c=    50  new_sample=   6980  est_cov=0.6405
+   iter  11: p=     41 (lcm=  40) c=    19  new_sample=   6109  est_cov=0.6527
+   iter  12: p=     43 (lcm=  42) c=    16  new_sample=   5404  est_cov=0.6635
+   iter  13: p=     71 (lcm=  35) c=    54  new_sample=   5170  est_cov=0.6738
+   iter  14: p=     53 (lcm=  52) c=    10  new_sample=   4193  est_cov=0.6822
+   iter  15: p=     61 (lcm=  60) c=     9  new_sample=   3267  est_cov=0.6888
+   iter  16: p=     67 (lcm=  66) c=    16  new_sample=   3194  est_cov=0.6952
+   iter  17: p=     79 (lcm=  78) c=    57  new_sample=   2618  est_cov=0.7004
+   iter  18: p=     89 (lcm=  88) c=    51  new_sample=   2144  est_cov=0.7047
+   iter  19: p=    241 (lcm= 120) c=     1  new_sample=   2063  est_cov=0.7088
+   iter  20: p=    313 (lcm= 156) c=   265  new_sample=   1526  est_cov=0.7119
+   iter  21: p=    127 (lcm= 126) c=   108  new_sample=   1441  est_cov=0.7147
+   iter  22: p=    131 (lcm= 130) c=    56  new_sample=   1417  est_cov=0.7176
+   iter  23: p=   6553 (lcm= 117) c=  1536  new_sample=   1355  est_cov=0.7203
+   iter  24: p=    337 (lcm= 168) c=    52  new_sample=   1256  est_cov=0.7228
+   iter  25: p=    181 (lcm= 180) c=   176  new_sample=   1180  est_cov=0.7252
+   iter  26: p=    199 (lcm= 198) c=   192  new_sample=   1107  est_cov=0.7274
+   iter  27: p=    157 (lcm= 156) c=    61  new_sample=   1076  est_cov=0.7295
+   iter  28: p=    211 (lcm= 210) c=   143  new_sample=   1033  est_cov=0.7316
+   iter  29: p=    937 (lcm= 234) c=   582  new_sample=    936  est_cov=0.7335
+   iter  30: p=    281 (lcm= 280) c=   130  new_sample=    664  est_cov=0.7348
+   iter  31: p=    331 (lcm= 330) c=   304  new_sample=    639  est_cov=0.7361
+   iter  32: p=    421 (lcm= 420) c=   130  new_sample=    491  est_cov=0.7370
+   iter  33: p=   1093 (lcm= 364) c=   239  new_sample=    460  est_cov=0.7380
+   iter  34: p=    397 (lcm= 396) c=   323  new_sample=    434  est_cov=0.7388
+   iter  35: p=    463 (lcm= 462) c=   317  new_sample=    394  est_cov=0.7396
+   iter  36: p=   1009 (lcm= 504) c=   404  new_sample=    376  est_cov=0.7404
+   iter  37: p=    521 (lcm= 520) c=   371  new_sample=    361  est_cov=0.7411
+   iter  38: p=    631 (lcm= 630) c=   500  new_sample=    357  est_cov=0.7418
+   iter  39: p=    911 (lcm= 455) c=   581  new_sample=    342  est_cov=0.7425
+   iter  40: p=    547 (lcm= 546) c=   157  new_sample=    341  est_cov=0.7432
+   iter  41: p=   1873 (lcm= 936) c=   336  new_sample=    313  est_cov=0.7438
+   iter  42: p=    617 (lcm= 616) c=   456  new_sample=    288  est_cov=0.7444
+   iter  43: p=   1321 (lcm= 660) c=   877  new_sample=    274  est_cov=0.7449
+   iter  44: p=    661 (lcm= 660) c=   103  new_sample=    271  est_cov=0.7455
+   iter  45: p=    859 (lcm= 858) c=   466  new_sample=    264  est_cov=0.7460
+   iter  46: p=   2341 (lcm= 780) c=  1851  new_sample=    264  est_cov=0.7465
+   iter  47: p=   2971 (lcm= 990) c=   397  new_sample=    213  est_cov=0.7470
+   iter  48: p=    991 (lcm= 990) c=   348  new_sample=    199  est_cov=0.7473
+   iter  49: p=   1171 (lcm=1170) c=   457  new_sample=    198  est_cov=0.7477
+   iter  50: p=   8191 (lcm= 910) c=  3809  new_sample=    196  est_cov=0.7481
+   iter  51: p=   3433 (lcm=1716) c=  2392  new_sample=    191  est_cov=0.7485
+   iter  52: p=   2521 (lcm=1260) c=   706  new_sample=    163  est_cov=0.7488
+   iter  53: p=   3121 (lcm=1560) c=   953  new_sample=    134  est_cov=0.7491
+   iter  54: p=   3697 (lcm=1848) c=  1142  new_sample=    128  est_cov=0.7494
+   iter  55: p=   7393 (lcm=1848) c=   832  new_sample=    125  est_cov=0.7496
+   iter  56: p=   2311 (lcm=2310) c=  1502  new_sample=    108  est_cov=0.7498
+   iter  57: p=   9241 (lcm=2310) c=   162  new_sample=    101  est_cov=0.7500
+   iter  58: p=  21841 (lcm=2184) c=  8395  new_sample=    101  est_cov=0.7502
+   iter  59: p=   2003 (lcm=2002) c=  1349  new_sample=     93  est_cov=0.7504
+   iter  60: p=   2731 (lcm=2730) c=  2435  new_sample=     81  est_cov=0.7506
+   iter  61: p=   2861 (lcm=2860) c=  1603  new_sample=     80  est_cov=0.7507
+   iter  62: p=  20593 (lcm=3432) c=   574  new_sample=     73  est_cov=0.7509
+   iter  63: p=   4621 (lcm=4620) c=  3862  new_sample=     63  est_cov=0.7510
+   iter  64: p=  55441 (lcm=4620) c= 10395  new_sample=     56  est_cov=0.7511
+   iter  65: p=  26209 (lcm=6552) c= 11286  new_sample=     53  est_cov=0.7512
+   iter  66: p=   6007 (lcm=6006) c=  1952  new_sample=     45  est_cov=0.7513
+   iter  67: p=  24571 (lcm=8190) c= 24086  new_sample=     43  est_cov=0.7514
+   iter  68: p=   8581 (lcm=8580) c=  6151  new_sample=     40  est_cov=0.7515
+   iter  69: p=   8009 (lcm=8008) c=  4600  new_sample=     38  est_cov=0.7516
+   iter  70: p=  18481 (lcm=9240) c= 13686  new_sample=     37  est_cov=0.7516
+   iter  71: p= 270271 (lcm=12870) c=165975  new_sample=     26  est_cov=0.7517
+   iter  72: p=  16381 (lcm=16380) c=  9562  new_sample=     24  est_cov=0.7517
+   iter  73: p=  20021 (lcm=20020) c=  1939  new_sample=     23  est_cov=0.7518
+   iter  74: p=  65521 (lcm=16380) c=  6480  new_sample=     22  est_cov=0.7518
+   iter  75: p=  51481 (lcm=25740) c= 32124  new_sample=     18  est_cov=0.7519
+   iter  76: p=  25741 (lcm=25740) c= 20598  new_sample=     17  est_cov=0.7519
+   iter  77: p=  48049 (lcm=24024) c=  9016  new_sample=     17  est_cov=0.7519
+   iter  78: p= 131041 (lcm=32760) c= 20392  new_sample=     17  est_cov=0.7520
+   iter  79: p=  36037 (lcm=36036) c=  4499  new_sample=     16  est_cov=0.7520
+   iter  80: p=  72073 (lcm=36036) c= 16585  new_sample=     15  est_cov=0.7520
+   iter  81: p= 120121 (lcm=30030) c= 68334  new_sample=     13  est_cov=0.7521
+   iter  82: p= 180181 (lcm=180180) c=112729  new_sample=      8  est_cov=0.7521
+   sample-greedy coverage est = 0.752074  (11.8s)
+
+>> M = 720,720
+   |candidates| = 99  S(M)=1.2490  indep_pred=0.7132
+   trajectory pred: greedy = 1-exp(-S) + 0.077 = 0.7902
+   sample size: 500,000
+   precomputing per-prime sample coset labels...
+   iter   1: p=      5 (lcm=   4) c=     3  new_sample= 125326  est_cov=0.2507
+   iter   2: p=      7 (lcm=   6) c=     3  new_sample=  62668  est_cov=0.3760
+   iter   3: p=     11 (lcm=  10) c=     4  new_sample=  33536  est_cov=0.4431
+   iter   4: p=     23 (lcm=  11) c=     3  new_sample=  25414  est_cov=0.4939
+   iter   5: p=     13 (lcm=  12) c=     5  new_sample=  22316  est_cov=0.5385
+   iter   6: p=     19 (lcm=  18) c=     4  new_sample=  18523  est_cov=0.5756
+   iter   7: p=     17 (lcm=  16) c=    16  new_sample=  17245  est_cov=0.6101
+   iter   8: p=     29 (lcm=  28) c=    22  new_sample=   9067  est_cov=0.6282
+   iter   9: p=     37 (lcm=  36) c=     2  new_sample=   7352  est_cov=0.6429
+   iter  10: p=     31 (lcm=  30) c=     7  new_sample=   7120  est_cov=0.6571
+   iter  11: p=     41 (lcm=  40) c=     4  new_sample=   6361  est_cov=0.6699
+   iter  12: p=     97 (lcm=  48) c=    95  new_sample=   6084  est_cov=0.6820
+   iter  13: p=     73 (lcm=  36) c=    18  new_sample=   5734  est_cov=0.6935
+   iter  14: p=     43 (lcm=  42) c=    36  new_sample=   5365  est_cov=0.7042
+   iter  15: p=     71 (lcm=  35) c=     9  new_sample=   4555  est_cov=0.7133
+   iter  16: p=     53 (lcm=  52) c=    42  new_sample=   3833  est_cov=0.7210
+   iter  17: p=     61 (lcm=  60) c=    32  new_sample=   2958  est_cov=0.7269
+   iter  18: p=     67 (lcm=  66) c=    54  new_sample=   2744  est_cov=0.7324
+   iter  19: p=     89 (lcm=  88) c=    21  new_sample=   2049  est_cov=0.7365
+   iter  20: p=    241 (lcm= 120) c=     1  new_sample=   2007  est_cov=0.7405
+   iter  21: p=     79 (lcm=  78) c=    25  new_sample=   1958  est_cov=0.7444
+   iter  22: p=    113 (lcm= 112) c=    41  new_sample=   1523  est_cov=0.7475
+   iter  23: p=    313 (lcm= 156) c=   161  new_sample=   1278  est_cov=0.7500
+   iter  24: p=    131 (lcm= 130) c=    59  new_sample=   1239  est_cov=0.7525
+   iter  25: p=    337 (lcm= 168) c=   214  new_sample=   1228  est_cov=0.7550
+   iter  26: p=   6553 (lcm= 117) c=    81  new_sample=   1166  est_cov=0.7573
+   iter  27: p=    127 (lcm= 126) c=   100  new_sample=   1137  est_cov=0.7596
+   iter  28: p=    577 (lcm= 144) c=   435  new_sample=   1106  est_cov=0.7618
+   iter  29: p=    181 (lcm= 180) c=   110  new_sample=   1053  est_cov=0.7639
+   iter  30: p=    211 (lcm= 210) c=    16  new_sample=    948  est_cov=0.7658
+   iter  31: p=    157 (lcm= 156) c=    15  new_sample=    924  est_cov=0.7676
+   iter  32: p=    199 (lcm= 198) c=    91  new_sample=    902  est_cov=0.7694
+   iter  33: p=    937 (lcm= 234) c=    70  new_sample=    886  est_cov=0.7712
+   iter  34: p=    281 (lcm= 280) c=    17  new_sample=    587  est_cov=0.7724
+   iter  35: p=    331 (lcm= 330) c=   233  new_sample=    566  est_cov=0.7735
+   iter  36: p=    673 (lcm= 336) c=   178  new_sample=    505  est_cov=0.7745
+   iter  37: p=    421 (lcm= 420) c=   396  new_sample=    427  est_cov=0.7754
+   iter  38: p=    397 (lcm= 396) c=   271  new_sample=    384  est_cov=0.7761
+   iter  39: p=   1093 (lcm= 364) c=   729  new_sample=    382  est_cov=0.7769
+   iter  40: p=    631 (lcm= 630) c=   231  new_sample=    359  est_cov=0.7776
+   iter  41: p=   1009 (lcm= 504) c=   346  new_sample=    329  est_cov=0.7783
+   iter  42: p=    521 (lcm= 520) c=   116  new_sample=    321  est_cov=0.7789
+   iter  43: p=    463 (lcm= 462) c=   295  new_sample=    317  est_cov=0.7796
+   iter  44: p=    547 (lcm= 546) c=   273  new_sample=    311  est_cov=0.7802
+   iter  45: p=    911 (lcm= 455) c=   160  new_sample=    290  est_cov=0.7808
+   iter  46: p=   1873 (lcm= 936) c=  1293  new_sample=    288  est_cov=0.7813
+   iter  47: p=   1249 (lcm= 624) c=  1094  new_sample=    265  est_cov=0.7819
+   iter  48: p=   1321 (lcm= 660) c=   407  new_sample=    240  est_cov=0.7824
+   iter  49: p=   2341 (lcm= 780) c=   628  new_sample=    239  est_cov=0.7828
+   iter  50: p=    617 (lcm= 616) c=   458  new_sample=    236  est_cov=0.7833
+   iter  51: p=    661 (lcm= 660) c=   537  new_sample=    232  est_cov=0.7838
+   iter  52: p=    859 (lcm= 858) c=   729  new_sample=    222  est_cov=0.7842
+   iter  53: p=   2971 (lcm= 990) c=  2493  new_sample=    219  est_cov=0.7846
+   iter  54: p=    881 (lcm= 880) c=   742  new_sample=    183  est_cov=0.7850
+   iter  55: p=   2017 (lcm=1008) c=   322  new_sample=    179  est_cov=0.7854
+   iter  56: p=   3433 (lcm=1716) c=  1551  new_sample=    175  est_cov=0.7857
+   iter  57: p=   1171 (lcm=1170) c=   820  new_sample=    166  est_cov=0.7861
+   iter  58: p=    991 (lcm= 990) c=   472  new_sample=    159  est_cov=0.7864
+   iter  59: p=   8191 (lcm= 910) c=    64  new_sample=    159  est_cov=0.7867
+   iter  60: p=   2521 (lcm=1260) c=  2374  new_sample=    139  est_cov=0.7870
+   iter  61: p=   3361 (lcm=1680) c=  2085  new_sample=    129  est_cov=0.7872
+   iter  62: p=   3169 (lcm=1584) c=   673  new_sample=    125  est_cov=0.7875
+   iter  63: p=  13441 (lcm=1680) c= 10002  new_sample=    119  est_cov=0.7877
+   iter  64: p=   2311 (lcm=2310) c=  2157  new_sample=    113  est_cov=0.7879
+   iter  65: p=   3121 (lcm=1560) c=  2612  new_sample=    110  est_cov=0.7882
+   iter  66: p=   3697 (lcm=1848) c=   137  new_sample=    106  est_cov=0.7884
+   iter  67: p=   7393 (lcm=1848) c=  3095  new_sample=     98  est_cov=0.7886
+   iter  68: p=  21841 (lcm=2184) c= 21265  new_sample=     85  est_cov=0.7887
+   iter  69: p=   9241 (lcm=2310) c=  6509  new_sample=     83  est_cov=0.7889
+   iter  70: p=   2003 (lcm=2002) c=   786  new_sample=     82  est_cov=0.7891
+   iter  71: p=   5281 (lcm=2640) c=  2836  new_sample=     75  est_cov=0.7892
+   iter  72: p=   2731 (lcm=2730) c=  1695  new_sample=     73  est_cov=0.7894
+   iter  73: p=   2861 (lcm=2860) c=   219  new_sample=     70  est_cov=0.7895
+   iter  74: p=  20593 (lcm=3432) c= 10175  new_sample=     61  est_cov=0.7896
+   iter  75: p=   4621 (lcm=4620) c=  1149  new_sample=     55  est_cov=0.7897
+   iter  76: p=  13729 (lcm=6864) c=  5381  new_sample=     52  est_cov=0.7898
+   iter  77: p=  26209 (lcm=6552) c= 25124  new_sample=     48  est_cov=0.7899
+   iter  78: p=  55441 (lcm=4620) c= 39008  new_sample=     48  est_cov=0.7900
+   iter  79: p=   8737 (lcm=4368) c=  4830  new_sample=     47  est_cov=0.7901
+   iter  80: p=   6007 (lcm=6006) c=   149  new_sample=     38  est_cov=0.7902
+   iter  81: p=   8581 (lcm=8580) c=  1227  new_sample=     37  est_cov=0.7903
+   iter  82: p=  24571 (lcm=8190) c= 12056  new_sample=     36  est_cov=0.7903
+   iter  83: p= 110881 (lcm=11088) c= 50243  new_sample=     31  est_cov=0.7904
+   iter  84: p=   8009 (lcm=8008) c=  3832  new_sample=     30  est_cov=0.7905
+   iter  85: p=  18481 (lcm=9240) c=  7985  new_sample=     29  est_cov=0.7905
+   iter  86: p= 270271 (lcm=12870) c=119508  new_sample=     24  est_cov=0.7906
+   iter  87: p=  20021 (lcm=20020) c=  5366  new_sample=     23  est_cov=0.7906
+   iter  88: p=  16381 (lcm=16380) c= 14045  new_sample=     22  est_cov=0.7907
+   iter  89: p=  65521 (lcm=16380) c= 18405  new_sample=     20  est_cov=0.7907
+   iter  90: p= 131041 (lcm=32760) c= 27234  new_sample=     17  est_cov=0.7907
+   iter  91: p=  25741 (lcm=25740) c=  1402  new_sample=     16  est_cov=0.7908
+   iter  92: p=  48049 (lcm=24024) c= 29999  new_sample=     16  est_cov=0.7908
+   iter  93: p=  51481 (lcm=25740) c= 26799  new_sample=     15  est_cov=0.7908
+   iter  94: p=  72073 (lcm=36036) c=  8821  new_sample=     15  est_cov=0.7909
+   iter  95: p=  36037 (lcm=36036) c= 13496  new_sample=     14  est_cov=0.7909
+   iter  96: p= 120121 (lcm=30030) c= 56978  new_sample=     14  est_cov=0.7909
+   iter  97: p=  96097 (lcm=48048) c= 32194  new_sample=     13  est_cov=0.7909
+   iter  98: p= 332641 (lcm=55440) c= 29240  new_sample=     10  est_cov=0.7910
+   iter  99: p= 180181 (lcm=180180) c=125766  new_sample=      7  est_cov=0.7910
+   sample-greedy coverage est = 0.790980  (13.8s)
+
+================ R11 SUMMARY ================
+         M   |cand|     S(M)      indep  traj_pred sample_cov    edge_pp
+    25,200       47   1.0656     0.6555     0.7325     0.7378      +8.24
+   360,360       82   1.1403     0.6803     0.7573     0.7521      +7.18
+   720,720       99   1.2490     0.7132     0.7902     0.7910      +7.78
+>> Saved (total 30.3s)

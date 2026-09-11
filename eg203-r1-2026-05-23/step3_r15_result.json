@@ -1,0 +1,39 @@
+{
+  "M": 5040,
+  "K_max": 20,
+  "m": "296329867923023988556065232134099613213158351259763837300818472989",
+  "M_lcm": "869504641134606859207981726972051356981253302432526944853553861635",
+  "n_candidates": 31,
+  "primes_in_greedy": 31,
+  "covered_composite": 292,
+  "residual_composite": 103,
+  "residual_prime": 5,
+  "primes_found": [
+    {
+      "k": 1,
+      "l": 6,
+      "value_digits": 69
+    },
+    {
+      "k": 4,
+      "l": 7,
+      "value_digits": 71
+    },
+    {
+      "k": 8,
+      "l": 6,
+      "value_digits": 71
+    },
+    {
+      "k": 9,
+      "l": 8,
+      "value_digits": 72
+    },
+    {
+      "k": 12,
+      "l": 15,
+      "value_digits": 77
+    }
+  ],
+  "elapsed_sec": 15.197540521621704
+}

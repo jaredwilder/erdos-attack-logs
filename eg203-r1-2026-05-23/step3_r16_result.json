@@ -1,0 +1,29 @@
+{
+  "M": 5040,
+  "K_max": 10,
+  "baseline_primes": 4,
+  "baseline_positions": [
+    [
+      1,
+      6
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      9,
+      8
+    ]
+  ],
+  "baseline_m_digits": 66,
+  "n_variations_tested": 9248,
+  "best_primes": 0,
+  "best_description": "swap p=5 c 1->3",
+  "best_positions": [],
+  "elapsed_sec": 34.30263018608093
+}

@@ -1,0 +1,61 @@
+======================================================================
+EG203 ORACLE SESSION — R25 FINAL SYNTHESIS
+======================================================================
+
+======================================================================
+RIGOROUS THEOREM PROVED (Expected-Coverage Theorem):
+======================================================================
+For the 2D form 2^k 3^l m + 1, along M_n = n!: S(n!) >= sum_{p<=n+1, p prime != 2,3} 1/p. By Mertens, S(n!) >= log log n + O(1) -> infty. Hence under uniformly random m, lim E[coverage at modulus n!] = 1.
+
+Proof: Lagrange + Mertens
+CLAIM-SEP: E (exact)
+M3 proof-artifact: step3_r13_rigorous_lemma.py + step3_r13_result.json
+Verified at: {10, 20, 50, 100, 200, 500, 1000} via direct computation of S(n!)
+
+======================================================================
+EG203 CONJECTURE STATUS (FULL CLAIM):
+======================================================================
+There exists m in Z_+ such that 2^k 3^l m + 1 is composite for every (k, l) in N_0 x N_0.
+Status: OPEN
+Gap: Concentration argument bridging E[cov] -> 1 (proven) to 'exists m with cov = 1'.
+
+Obstruction mechanism (precise, evidenced):
+  1. S(M) growth too slow (~ log log M) for direct argument [R3, R13]
+  2. Variance under random m is 150x independence prediction [R14, R21]
+  3. Cells are too positively correlated for Janson / Lovász [R21, R23]
+  4. Bateman-Horn density on residual gives primes in any finite box [R15, R17, R19, R20, R24]
+  5. ILP/exact-cover too expensive at relevant M scale [R22]
+
+What would close it: Filaseta-Konyagin-style probabilistic NT with concentration, OR Pappalardi-Murty density acceleration, OR explicit construction at astronomical M ~ 10^88 (intractable)
+
+======================================================================
+25-ROUND SUMMARY TABLE:
+======================================================================
+Round  Verdict                          Key finding
+R1     ESCALATION                       1D-edge interpretation killed; 2D-coset reframing
+R2     KILL (25200,144)                 Density 0.726 < 1; info-theoretic obstruction
+R3     partial-CLOSURE                  S(M) ~ 0.46 log log M across 9 OOM
+R4     KILL greedy modest-M             Overlap 30.5% >> margin 2.1% at M=5040
+R5     CLOSURE + GTH on sub-claim       MWU=greedy at M=5040, 71.72%
+R6     partial-CLOSURE trajectory       M >= 10^87.7 for 99% cov projection
+R7     CLOSURE structural               Z/4xZ/4 residual from p=5; no single-prime fix
+R8     CLOSURE algorithmic              LS lift <0.1pp
+R9     CLOSURE Pmax                     Density curtain tight
+R10    KILL asymmetric                  S bound by min(L2, L3)
+R11    CLOSURE trajectory at large M    M=720720 confirmed 79%
+R12    CLOSURE restart variance         Variance = 0
+R13    PROVED RIGOROUS THEOREM          S(n!) -> infty; E[cov] -> 1
+R14    KILL simple probabilistic        Variance 150x independence
+R15    KILL greedy m                    5 explicit primes in [1, 20]^2
+R16    partial finding                  0 primes in [1, 10]^2 via 1-swap
+R17    KILL R16 candidate               12 primes in [1, 40]^2
+R18    partial finding                  M=720720 gives 0 primes in [1, 30]^2
+R19    KILL R18 candidate               28 primes in [1, 100]^2
+R20    confirms pattern                 M=12M still 4 primes in [1, 50]^2
+R21    KILL Janson                      mu^2 ~ E[X^2] so bound degenerate
+R22    CLOSURE exact small-M            C*(12)=44%, C*(24)=44%, matches greedy
+R23    KILL Chebyshev decisive          P[X=0] <= 0.001 too loose
+R24    partial 2-swap                   M=720720 gives 2 primes in [1, 50]^2
+R25    FINAL SYNTHESIS                  Rigorous theorem stated; EG203 itself OPEN
+
+>> Saved final synthesis to step3_r25_final_synthesis.json

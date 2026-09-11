@@ -1,0 +1,29 @@
+>> EG203 R37 v2: TIGHT-LB BnB at M=144
+>> 9 candidates: [5, 7, 13, 17, 19, 37, 73, 97, 577]
+   p=    5 (4 cosets, each covers 5113)
+   p=    7 (6 cosets, each covers 3385)
+   p=   13 (12 cosets, each covers 1669)
+   p=   17 (16 cosets, each covers 1270)
+   p=   19 (18 cosets, each covers 1137)
+   p=   37 (36 cosets, each covers 565)
+   p=   73 (36 cosets, each covers 549)
+   p=   97 (48 cosets, each covers 427)
+   p=  577 (144 cosets, each covers 141)
+>> Universe interior: 20449 (expect 20449)
+>> Order: [(5, 4), (7, 6), (13, 12), (17, 16), (19, 18), (37, 36), (73, 36), (97, 48), (577, 144)]
+   *** NEW BEST: X = 8786
+   *** NEW BEST: X = 8779
+   nodes=50,000 pruned=48,256 best_X=8779 depth=7 (27.2s)
+   nodes=100,000 pruned=96,668 best_X=8779 depth=7 (55.1s)
+   *** NEW BEST: X = 8778
+   nodes=150,000 pruned=145,038 best_X=8778 depth=5 (81.9s)
+   nodes=200,000 pruned=193,431 best_X=8778 depth=5 (109.4s)
+   nodes=250,000 pruned=241,787 best_X=8778 depth=6 (137.0s)
+
+================ R37 v2 RESULT ================
+M = 144, candidates = 9
+Nodes visited: 286,877
+Nodes pruned: 277,442
+Min X over ALL assignments: 8778
+VERDICT: RIGOROUS NEGATIVE AT M=144. Min uncovered = 8778 / 20449.
+Time: 159.0s

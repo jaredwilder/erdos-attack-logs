@@ -1,0 +1,95 @@
+>> EG203 R6: coverage scaling, M in [144, 720, 2520, 5040, 10080, 25200], Pmax=200000
+
+>> M = 144
+   |candidates| = 9
+   S(M) = 0.701389  indep_pred = 0.5041
+   coverage = 0.570346  (greedy vs indep: +6.62 pp)  used 9 primes  (0.0s)
+
+>> M = 720
+   |candidates| = 15
+   S(M) = 0.890278  indep_pred = 0.5895
+   coverage = 0.662466  (greedy vs indep: +7.30 pp)  used 15 primes  (0.1s)
+
+>> M = 2,520
+   |candidates| = 23
+   S(M) = 0.917063  indep_pred = 0.6003
+   coverage = 0.667724  (greedy vs indep: +6.74 pp)  used 23 primes  (2.7s)
+
+>> M = 5,040
+   |candidates| = 31
+   S(M) = 1.021429  indep_pred = 0.6399
+      iter   1: p=     5 (lcm=   4) c=     1 new=6,347,881 remaining=19,043,640
+      iter   2: p=     7 (lcm=   6) c=     3 new=3,174,360 remaining=15,869,280
+      iter   3: p=    11 (lcm=  10) c=     2 new=1,692,936 remaining=14,176,344
+      iter   4: p=    13 (lcm=  12) c=     3 new=1,234,380 remaining=12,941,964
+      iter   5: p=    19 (lcm=  18) c=     8 new=1,034,376 remaining=11,907,588
+      iter   6: p=    17 (lcm=  16) c=     1 new=961,380 remaining=10,946,208
+      iter   7: p=    29 (lcm=  28) c=     2 new=500,412 remaining=10,445,796
+      iter   8: p=    37 (lcm=  36) c=     1 new=408,660 remaining=10,037,136
+      iter   9: p=    31 (lcm=  30) c=     5 new=394,464 remaining=9,642,672
+      iter  10: p=    41 (lcm=  40) c=    25 new=357,588 remaining=9,285,084
+      iter  11: p=    97 (lcm=  48) c=    33 new=330,008 remaining=8,955,076
+      iter  12: p=    73 (lcm=  36) c=     2 new=320,364 remaining=8,634,712
+      iter  13: p=    43 (lcm=  42) c=     3 new=292,656 remaining=8,342,056
+      iter  14: p=    71 (lcm=  35) c=     5 new=255,679 remaining=8,086,377
+      iter  15: p=    61 (lcm=  60) c=    41 new=166,711 remaining=7,919,666
+      iter  16: p=   241 (lcm= 120) c=    80 new=126,264 remaining=7,793,402
+      iter  17: p=   113 (lcm= 112) c=    28 new=89,352 remaining=7,704,050
+      iter  18: p=   577 (lcm= 144) c=   121 new=81,057 remaining=7,622,993
+      iter  19: p=   127 (lcm= 126) c=    94 new=72,332 remaining=7,550,661
+      iter  20: p=   337 (lcm= 168) c=    78 new=70,470 remaining=7,480,191
+      iter  21: p=   181 (lcm= 180) c=    52 new=66,235 remaining=7,413,956
+      iter  22: p=   211 (lcm= 210) c=   207 new=65,276 remaining=7,348,680
+      iter  23: p=   281 (lcm= 280) c=    50 new=34,850 remaining=7,313,830
+      iter  24: p=   673 (lcm= 336) c=    73 new=31,298 remaining=7,282,532
+      iter  25: p=   421 (lcm= 420) c=   124 new=26,894 remaining=7,255,638
+      iter  26: p=  1009 (lcm= 504) c=   336 new=22,168 remaining=7,233,470
+      iter  27: p=   631 (lcm= 630) c=   341 new=18,868 remaining=7,214,602
+      iter  28: p=  2017 (lcm=1008) c=   332 new=11,116 remaining=7,203,486
+      iter  29: p=  2521 (lcm=1260) c=  1193 new=7,690 remaining=7,195,796
+      iter  30: p= 13441 (lcm=1680) c=  6557 new=7,494 remaining=7,188,302
+      iter  31: p=  3361 (lcm=1680) c=  1134 new=7,251 remaining=7,181,051
+   coverage = 0.717187  (greedy vs indep: +7.73 pp)  used 31 primes  (15.9s)
+
+>> M = 10,080
+   |candidates| = 33
+   S(M) = 1.031944  indep_pred = 0.6437
+      iter   1: p=     5 (lcm=   4) c=     1 new=25,396,561 remaining=76,189,680
+      iter   2: p=     7 (lcm=   6) c=     3 new=12,699,120 remaining=63,490,560
+      iter   3: p=    11 (lcm=  10) c=     2 new=6,772,752 remaining=56,717,808
+      iter   4: p=    13 (lcm=  12) c=     3 new=4,938,360 remaining=51,779,448
+      iter   5: p=    19 (lcm=  18) c=     8 new=4,138,512 remaining=47,640,936
+      iter   6: p=    17 (lcm=  16) c=     1 new=3,845,520 remaining=43,795,416
+      iter   7: p=    29 (lcm=  28) c=     2 new=2,002,104 remaining=41,793,312
+      iter   8: p=    37 (lcm=  36) c=     1 new=1,634,920 remaining=40,158,392
+      iter   9: p=    31 (lcm=  30) c=     5 new=1,578,024 remaining=38,580,368
+      iter  10: p=    41 (lcm=  40) c=    25 new=1,430,856 remaining=37,149,512
+      iter  11: p=    97 (lcm=  48) c=    33 new=1,320,340 remaining=35,829,172
+      iter  12: p=    73 (lcm=  36) c=     2 new=1,282,096 remaining=34,547,076
+      iter  13: p=    43 (lcm=  42) c=     3 new=1,170,624 remaining=33,376,452
+      iter  14: p=    71 (lcm=  35) c=     5 new=1,023,002 remaining=32,353,450
+      iter  15: p=    61 (lcm=  60) c=    41 new=667,364 remaining=31,686,086
+      iter  16: p=   241 (lcm= 120) c=    80 new=505,056 remaining=31,181,030
+      iter  17: p=   193 (lcm=  96) c=    56 new=366,543 remaining=30,814,487
+      iter  18: p=   113 (lcm= 112) c=    28 new=351,576 remaining=30,462,911
+      iter  19: p=   577 (lcm= 144) c=   121 new=324,282 remaining=30,138,629
+      iter  20: p=   127 (lcm= 126) c=    94 new=284,318 remaining=29,854,311
+      iter  21: p=   337 (lcm= 168) c=    78 new=281,880 remaining=29,572,431
+      iter  22: p=   181 (lcm= 180) c=    52 new=264,996 remaining=29,307,435
+      iter  23: p=   211 (lcm= 210) c=   207 new=257,447 remaining=29,049,988
+      iter  24: p=   281 (lcm= 280) c=    50 new=137,222 remaining=28,912,766
+      iter  25: p=   673 (lcm= 336) c=   196 new=125,200 remaining=28,787,566
+      iter  26: p=   421 (lcm= 420) c=   124 new=107,592 remaining=28,679,974
+      iter  27: p=  1009 (lcm= 504) c=   529 new=88,992 remaining=28,590,982
+      iter  28: p=   631 (lcm= 630) c=   341 new=74,800 remaining=28,516,182
+      iter  29: p=  2017 (lcm=1008) c=   332 new=44,464 remaining=28,471,718
+      iter  30: p=  2521 (lcm=1260) c=  1193 new=30,760 remaining=28,440,958
+      iter  31: p= 13441 (lcm=1680) c=  6557 new=29,628 remaining=28,411,330
+      iter  32: p=  3361 (lcm=1680) c=    38 new=28,590 remaining=28,382,740
+      iter  33: p= 20161 (lcm=10080) c=  2161 new=5,093 remaining=28,377,647
+   coverage = 0.720655  (greedy vs indep: +7.70 pp)  used 33 primes  (73.2s)
+
+>> M = 25,200
+   |candidates| = 47
+   S(M) = 1.065595  indep_pred = 0.6555
+      iter   1: p=     5 (lcm=   4) c=     1 new=158,747,401 remaining=476,242,200

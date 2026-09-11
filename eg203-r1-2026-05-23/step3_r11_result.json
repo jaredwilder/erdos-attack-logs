@@ -1,0 +1,37 @@
+{
+  "rows": [
+    {
+      "M": 25200,
+      "n_candidates": 47,
+      "S": 1.065595238095238,
+      "indep_pred": 0.6554772793265566,
+      "traj_pred": 0.7324772793265566,
+      "sample_greedy_cov": 0.73783,
+      "edge_pp": 8.235272067344335,
+      "primes_used": 47
+    },
+    {
+      "M": 360360,
+      "n_candidates": 82,
+      "S": 1.1403402153402153,
+      "indep_pred": 0.6802897670141469,
+      "traj_pred": 0.7572897670141469,
+      "sample_greedy_cov": 0.752074,
+      "edge_pp": 7.1784232985853125,
+      "primes_used": 82
+    },
+    {
+      "M": 720720,
+      "n_candidates": 99,
+      "S": 1.2489579864579865,
+      "indep_pred": 0.7131965056652501,
+      "traj_pred": 0.79019650566525,
+      "sample_greedy_cov": 0.79098,
+      "edge_pp": 7.778349433474996,
+      "primes_used": 99
+    }
+  ],
+  "Pmax_candidates": 500000,
+  "sample_N": 500000,
+  "elapsed_sec": 30.34312391281128
+}

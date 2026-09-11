@@ -1,0 +1,19 @@
+>> EG203 R20: M=12252240, box [1, 50]^2, Pmax=500000
+   |candidates| = 179
+   baseline m has 646 digits
+>> baseline [1, 50]^2...
+   baseline: 4 primes (16.2s)
+     positions: [(3, 18), (17, 2), (18, 47), (22, 34)]
+>> 1-swap on smallest 8 primes by lcm...
+   NEW BEST: swap p=7 c 6->3  primes=3  (122.3s)
+   NEW BEST: swap p=7 c 6->5  primes=2  (162.0s)
+   NEW BEST: swap p=23 c 9->1  primes=1  (340.7s)
+   NEW BEST: swap p=23 c 9->2  primes=0  (358.8s)
+   tested 97 1-swap variations (1732.0s)
+
+================ R20 RESULT ================
+M = 12252240, box = [1, 50]^2 = 2500 cells
+|candidates| = 179
+baseline: 4 primes
+best: 0 primes (swap p=23 c 9->2)
+>> Saved (total 1768.9s)

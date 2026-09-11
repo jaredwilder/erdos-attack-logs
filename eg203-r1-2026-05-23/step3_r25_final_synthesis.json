@@ -1,0 +1,151 @@
+{
+  "rigorous_theorem": {
+    "name": "Expected-Coverage Theorem (R13)",
+    "statement": "For the 2D form 2^k 3^l m + 1, along M_n = n!: S(n!) >= sum_{p<=n+1, p prime != 2,3} 1/p. By Mertens, S(n!) >= log log n + O(1) -> infty. Hence under uniformly random m, lim E[coverage at modulus n!] = 1.",
+    "proof": "Lagrange + Mertens",
+    "claim_sep": "E (exact)",
+    "verified_at_n": "{10, 20, 50, 100, 200, 500, 1000} via direct computation of S(n!)",
+    "M3_proof_artifact_path": "step3_r13_rigorous_lemma.py + step3_r13_result.json"
+  },
+  "open_problem": {
+    "name": "Erdos-Graham #203 (full conjecture)",
+    "statement": "There exists m in Z_+ such that 2^k 3^l m + 1 is composite for every (k, l) in N_0 x N_0.",
+    "status": "OPEN",
+    "gap": "Concentration argument bridging E[cov] -> 1 (proven) to 'exists m with cov = 1'.",
+    "obstruction_mechanism": [
+      "S(M) growth too slow (~ log log M) for direct argument [R3, R13]",
+      "Variance under random m is 150x independence prediction [R14, R21]",
+      "Cells are too positively correlated for Janson / Lov\u00e1sz [R21, R23]",
+      "Bateman-Horn density on residual gives primes in any finite box [R15, R17, R19, R20, R24]",
+      "ILP/exact-cover too expensive at relevant M scale [R22]"
+    ],
+    "what_would_close": "Filaseta-Konyagin-style probabilistic NT with concentration, OR Pappalardi-Murty density acceleration, OR explicit construction at astronomical M ~ 10^88 (intractable)"
+  },
+  "summary_table": [
+    {
+      "round": "R1",
+      "verdict": "ESCALATION",
+      "finding": "1D-edge interpretation killed; 2D-coset reframing"
+    },
+    {
+      "round": "R2",
+      "verdict": "KILL (25200,144)",
+      "finding": "Density 0.726 < 1; info-theoretic obstruction"
+    },
+    {
+      "round": "R3",
+      "verdict": "partial-CLOSURE",
+      "finding": "S(M) ~ 0.46 log log M across 9 OOM"
+    },
+    {
+      "round": "R4",
+      "verdict": "KILL greedy modest-M",
+      "finding": "Overlap 30.5% >> margin 2.1% at M=5040"
+    },
+    {
+      "round": "R5",
+      "verdict": "CLOSURE + GTH on sub-claim",
+      "finding": "MWU=greedy at M=5040, 71.72%"
+    },
+    {
+      "round": "R6",
+      "verdict": "partial-CLOSURE trajectory",
+      "finding": "M >= 10^87.7 for 99% cov projection"
+    },
+    {
+      "round": "R7",
+      "verdict": "CLOSURE structural",
+      "finding": "Z/4xZ/4 residual from p=5; no single-prime fix"
+    },
+    {
+      "round": "R8",
+      "verdict": "CLOSURE algorithmic",
+      "finding": "LS lift <0.1pp"
+    },
+    {
+      "round": "R9",
+      "verdict": "CLOSURE Pmax",
+      "finding": "Density curtain tight"
+    },
+    {
+      "round": "R10",
+      "verdict": "KILL asymmetric",
+      "finding": "S bound by min(L2, L3)"
+    },
+    {
+      "round": "R11",
+      "verdict": "CLOSURE trajectory at large M",
+      "finding": "M=720720 confirmed 79%"
+    },
+    {
+      "round": "R12",
+      "verdict": "CLOSURE restart variance",
+      "finding": "Variance = 0"
+    },
+    {
+      "round": "R13",
+      "verdict": "PROVED RIGOROUS THEOREM",
+      "finding": "S(n!) -> infty; E[cov] -> 1"
+    },
+    {
+      "round": "R14",
+      "verdict": "KILL simple probabilistic",
+      "finding": "Variance 150x independence"
+    },
+    {
+      "round": "R15",
+      "verdict": "KILL greedy m",
+      "finding": "5 explicit primes in [1, 20]^2"
+    },
+    {
+      "round": "R16",
+      "verdict": "partial finding",
+      "finding": "0 primes in [1, 10]^2 via 1-swap"
+    },
+    {
+      "round": "R17",
+      "verdict": "KILL R16 candidate",
+      "finding": "12 primes in [1, 40]^2"
+    },
+    {
+      "round": "R18",
+      "verdict": "partial finding",
+      "finding": "M=720720 gives 0 primes in [1, 30]^2"
+    },
+    {
+      "round": "R19",
+      "verdict": "KILL R18 candidate",
+      "finding": "28 primes in [1, 100]^2"
+    },
+    {
+      "round": "R20",
+      "verdict": "confirms pattern",
+      "finding": "M=12M still 4 primes in [1, 50]^2"
+    },
+    {
+      "round": "R21",
+      "verdict": "KILL Janson",
+      "finding": "mu^2 ~ E[X^2] so bound degenerate"
+    },
+    {
+      "round": "R22",
+      "verdict": "CLOSURE exact small-M",
+      "finding": "C*(12)=44%, C*(24)=44%, matches greedy"
+    },
+    {
+      "round": "R23",
+      "verdict": "KILL Chebyshev decisive",
+      "finding": "P[X=0] <= 0.001 too loose"
+    },
+    {
+      "round": "R24",
+      "verdict": "partial 2-swap",
+      "finding": "M=720720 gives 2 primes in [1, 50]^2"
+    },
+    {
+      "round": "R25",
+      "verdict": "FINAL SYNTHESIS",
+      "finding": "Rigorous theorem stated; EG203 itself OPEN"
+    }
+  ]
+}

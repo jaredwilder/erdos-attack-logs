@@ -1,0 +1,11 @@
+>> EG203 R28: sub-Gaussian at M=5040, N=100 samples
+   |candidates| = 31
+>> Precomputing per-prime masks (memory intense)...
+Traceback (most recent call last):
+  File "C:\Users\jared\Local Sites\woocommerce-enterprise\oracle\runs\eg203_r1_20260523\step3_r28_subgauss_M5040.py", line 145, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\jared\Local Sites\woocommerce-enterprise\oracle\runs\eg203_r1_20260523\step3_r28_subgauss_M5040.py", line 53, in main
+    mask = block[k_mod[:, None], l_mod[None, :]]
+           ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 24.2 MiB for an array with shape (5040, 5040) and data type bool

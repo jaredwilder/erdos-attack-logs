@@ -1,0 +1,32 @@
+>> EG203 R28b: sub-Gaussian at M=5040, N=100 samples
+   |candidates| = 31
+   prime data built
+   sample 10/100: X = 8821371, mean = 8724704.0, min = 8163794, std = 494632.9  (24.1s)
+   sample 20/100: X = 8426515, mean = 8581049.9, min = 8074032, std = 418813.6  (46.8s)
+   sample 30/100: X = 8917024, mean = 8605500.9, min = 8041409, std = 409124.0  (67.2s)
+   sample 40/100: X = 8163142, mean = 8606729.7, min = 8041409, std = 389146.0  (87.5s)
+   sample 50/100: X = 8449933, mean = 8638965.9, min = 8041409, std = 386123.8  (107.7s)
+   sample 60/100: X = 8185246, mean = 8620796.6, min = 8041409, std = 362127.9  (128.4s)
+   sample 70/100: X = 8519200, mean = 8598172.0, min = 8001053, std = 358244.9  (149.5s)
+   sample 80/100: X = 9167982, mean = 8591037.9, min = 8001053, std = 353778.5  (172.2s)
+   sample 90/100: X = 8818336, mean = 8609740.8, min = 8001053, std = 347001.9  (196.6s)
+   sample 100/100: X = 8888285, mean = 8612507.7, min = 8001053, std = 337583.6  (221.1s)
+
+================ R28b RESULT ================
+M = 5040, n_samples = 100
+mu = 8612507.70, sigma = 337583.59
+variance = 1.1396e+11
+min X = 8001053, max X = 9705989
+skewness = 0.4975
+excess kurtosis = 0.0222
+   sub-Gaussian? NO
+mu/sigma = 25.5122
+Chebyshev upper P[X=0]: 1.5364e-03
+4th-moment upper P[X=0]: 7.1339e-06
+Gaussian-tail extrapolation log(P[X=0]) <= -325.44
+   in log_10: -141.34
+log(prod_primes) = 151.83
+   in log_10: 65.94
+log_10(E[#X=0 classes] under Gaussian): -75.3961
+>> UNDER SUB-GAUSSIAN: E[#X=0 classes] < 1 — NO m at M=5040
+>> Saved (total 221.7s)

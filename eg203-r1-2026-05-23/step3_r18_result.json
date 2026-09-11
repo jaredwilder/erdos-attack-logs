@@ -1,0 +1,30 @@
+{
+  "M": 720720,
+  "test_K": 30,
+  "n_candidates": 97,
+  "sample_N": 100000,
+  "baseline_primes": 4,
+  "baseline_positions": [
+    [
+      2,
+      10
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      6,
+      16
+    ],
+    [
+      30,
+      25
+    ]
+  ],
+  "best_primes": 0,
+  "best_description": "swap p=7 c 6->5",
+  "best_positions": [],
+  "best_m_digits": 299,
+  "elapsed_sec": 129.01794695854187
+}

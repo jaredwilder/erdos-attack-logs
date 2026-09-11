@@ -1,0 +1,24 @@
+>> EG203 R8 (revised): local-search improvement on greedy
+
+>> M = 144
+   |candidates| = 9
+   greedy coverage = 0.570346  (0.0s)
+   start local search: greedy cov = 0.570346
+   outer iter 1: no improving swap; LOCAL OPTIMUM at 0.570346
+   local-search coverage = 0.570346  (0.2s)
+   LIFT: +0.0000 pp from greedy to local-opt
+
+>> M = 720
+   |candidates| = 15
+   greedy coverage = 0.662466  (0.2s)
+   start local search: greedy cov = 0.662466
+   outer iter 1: swap p=61 8->10  new_cov=0.662704  gain=+0.0238 pp
+   outer iter 2: swap p=97 33->4  new_cov=0.662909  gain=+0.0205 pp
+   outer iter 3: no improving swap; LOCAL OPTIMUM at 0.662909
+   local-search coverage = 0.662909  (42.9s)
+   LIFT: +0.0443 pp from greedy to local-opt
+
+>> M = 2520
+   |candidates| = 23
+   greedy coverage = 0.667724  (2.9s)
+   start local search: greedy cov = 0.667724

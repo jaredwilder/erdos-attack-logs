@@ -1,0 +1,37 @@
+>> EG203 R23: Suen-style + Paley-Zygmund + Chebyshev bounds
+
+>> M = 144
+   M=144, |candidates|=9
+   mu = 9533.94
+   Var = 112435.51
+   E[X^2] = 91008473.68
+   Paley-Zygmund: P[X=0] <= 1 - mu^2/E[X^2] = 0.001235
+   Chebyshev: P[X=0] <= Var/mu^2 = 0.001237
+
+>> M = 720
+   M=720, |candidates|=15
+   mu = 198257.24
+   Var = 19950428.12
+   E[X^2] = 39325883251.52
+   Paley-Zygmund: P[X=0] <= 1 - mu^2/E[X^2] = 0.000507
+   Chebyshev: P[X=0] <= Var/mu^2 = 0.000508
+
+>> M = 5040
+   M=5040, |candidates|=31
+   mu = 8528265.21
+   Var = 85705926249.42
+   E[X^2] = 72817013383906.59
+   Paley-Zygmund: P[X=0] <= 1 - mu^2/E[X^2] = 0.001177
+   Chebyshev: P[X=0] <= Var/mu^2 = 0.001178
+
+>> M = 25200
+   M=25200, |candidates|=47
+Traceback (most recent call last):
+  File "C:\Users\jared\Local Sites\woocommerce-enterprise\oracle\runs\eg203_r1_20260523\step3_r23_suen.py", line 155, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\jared\Local Sites\woocommerce-enterprise\oracle\runs\eg203_r1_20260523\step3_r23_suen.py", line 118, in main
+    moments = compute_moments_at_M(M)
+  File "C:\Users\jared\Local Sites\woocommerce-enterprise\oracle\runs\eg203_r1_20260523\step3_r23_suen.py", line 54, in compute_moments_at_M
+    cell_cosets = np.zeros((L, L, len(cands)), dtype=np.int32)
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 111. GiB for an array with shape (25200, 25200, 47) and data type int32

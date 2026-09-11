@@ -1,0 +1,29 @@
+>> EG203 R21: Janson 2nd moment at M=720
+   |candidates| = 15
+>> Computing per-cell coset matrices...
+   built cell_cosets shape (720, 720, 15)
+   p_uncov (per cell, prod of (1-1/lcm)) = 0.383505
+   mu = E[X] = 198257.24  (interior cells: 516,961)
+>> Sampling pairs to estimate E[X^2]...
+   avg P[both uncov] over sample = 0.147150
+   E[X^2] approx 39325883251.52
+   Var = E[X^2] - mu^2 = 19950428.12
+   std = sqrt(Var) = 4466.59
+   std in coverage units = 0.008640
+   Var_indep (cells independent) = 122224.55
+   Var / Var_indep = 163.23
+   Delta_Janson approx 19828203.56 (excess pairwise covariance)
+>> Janson upper bound on P[X=0] (full cover): 0.000000e+00
+>> FKG lower bound on P[X=0] (all covered): 0.000000e+00
+AttributeError: 'int' object has no attribute 'log10'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\jared\Local Sites\woocommerce-enterprise\oracle\runs\eg203_r1_20260523\step3_r21_janson.py", line 221, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\jared\Local Sites\woocommerce-enterprise\oracle\runs\eg203_r1_20260523\step3_r21_janson.py", line 182, in main
+    n_classes_log10 = float(np.log10(prod_primes))
+                            ~~~~~~~~^^^^^^^^^^^^^
+TypeError: loop of ufunc does not support argument 0 of type int which has no callable log10 method

@@ -1,0 +1,29 @@
+>> EG203 R22: EXHAUSTIVE max-cover at small M
+
+>> M = 12, |primes| = 3, S = 0.5000, indep_pred = 0.3935, combinations = 288
+   total combinations: 288
+   EXACT C*(12) = 0.446281  (0.0s)
+   best combo: [(5, 1), (7, 3), (13, 2)]
+
+>> M = 24, |primes| = 3, S = 0.5000, indep_pred = 0.3935, combinations = 288
+   total combinations: 288
+   EXACT C*(24) = 0.438563  (0.0s)
+   best combo: [(5, 2), (7, 3), (13, 4)]
+
+>> M = 36, |primes| = 6, S = 0.6111, indep_pred = 0.4573, combinations = 6,718,464
+   skipping (too many combinations)
+
+>> M = 60, |primes| = 6, S = 0.6500, indep_pred = 0.4780, combinations = 5,184,000
+   skipping (too many combinations)
+
+>> M = 72, |primes| = 6, S = 0.6111, indep_pred = 0.4573, combinations = 6,718,464
+   skipping (too many combinations)
+
+>> M = 120, |primes| = 8, S = 0.6833, indep_pred = 0.4951, combinations = 24,883,200,000
+   skipping (too many combinations)
+
+================ R22 SUMMARY ================
+     M   |primes|     S(M)   indep_pred    C*(M) exact
+    12          3   0.5000       0.3935       0.446281
+    24          3   0.5000       0.3935       0.438563
+>> Saved (total 0.5s)

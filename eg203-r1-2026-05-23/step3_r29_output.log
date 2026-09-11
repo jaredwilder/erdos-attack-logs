@@ -1,0 +1,30 @@
+>> EG203 R29: extreme value scaling at M=720
+   |candidates| = 15
+   masks built
+   N=10: empirical min = 186963, sub-G pred = 182696, diff = 4267  (0.0s)
+   N=50: empirical min = 183634, sub-G pred = 177970, diff = 5664  (0.1s)
+   N=100: empirical min = 181562, sub-G pred = 176036, diff = 5526  (0.2s)
+   N=500: empirical min = 181562, sub-G pred = 173220, diff = 8342  (0.7s)
+   N=1000: empirical min = 181562, sub-G pred = 170972, diff = 10590  (1.5s)
+   N=5000: empirical min = 180427, sub-G pred = 168388, diff = 12039  (7.7s)
+   N = 10^5: predicted min X = 160237
+   N = 10^10: predicted min X = 149195
+   N = 10^20: predicted min X = 128904
+   N = 10^29: predicted min X = 113335
+   N = 10^59: predicted min X = 78190
+   N = 10^100: predicted min X = 43273
+   N = 10^141: predicted min X = 14238
+
+At what N does sub-G predict min X = 0?
+   N_critical = exp(376.87) = 10^163.67
+Traceback (most recent call last):
+  File "C:\Users\jared\Local Sites\woocommerce-enterprise\oracle\runs\eg203_r1_20260523\step3_r29_extreme.py", line 115, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\jared\Local Sites\woocommerce-enterprise\oracle\runs\eg203_r1_20260523\step3_r29_extreme.py", line 100, in main
+    print(f"   At M=720, prod_primes ~ 10^28 \u2192 far less than N_critical 10^{crit_log_N_10:.2f}", flush=True)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jared\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 33: character maps to <undefined>

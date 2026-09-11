@@ -1,0 +1,33 @@
+>> EG203 R26: 4th moment at M=720, N=400 samples
+   |candidates| = 15
+>> Precomputing per-prime masks...
+   precomputed
+   sample 50/400: X = 196790, mean = 197178.4, min = 183634, max = 215170  (0.1s)
+   sample 100/400: X = 201831, mean = 197164.9, min = 181562, max = 215170  (0.2s)
+   sample 150/400: X = 198162, mean = 197674.0, min = 181562, max = 215170  (0.2s)
+   sample 200/400: X = 199840, mean = 197682.1, min = 181562, max = 215170  (0.3s)
+   sample 250/400: X = 199510, mean = 197794.5, min = 181562, max = 215170  (0.4s)
+   sample 300/400: X = 193803, mean = 197781.9, min = 181562, max = 218820  (0.4s)
+   sample 350/400: X = 191119, mean = 197890.6, min = 181562, max = 218820  (0.5s)
+   sample 400/400: X = 190364, mean = 197858.2, min = 181562, max = 218951  (0.6s)
+
+================ R26 RESULT ================
+M = 720, n_samples = 400
+X (uncov count) statistics:
+  mean = 197858.24  (0.382733 of 516961 cells)
+  std = 7055.89
+  min observed = 181562
+  max observed = 218951
+  variance = 49785635.49
+  central 3rd moment (skewness * sigma^3) = 8.8353e+10
+  central 4th moment = 6.9067e+15
+  skewness = 0.2515
+  excess kurtosis = -0.2135  (0=Gaussian, >0=heavy tails)
+
+4th-moment Markov upper on P[X=0]: mom4/mu^4 = 4.5067e-06
+Chebyshev (2nd-moment) upper on P[X=0]: var/mu^2 = 1.2717e-03
+4TH MOMENT TIGHTER by factor 282.19x
+
+min coverage observed (max in samples): 0.351210
+  -- corresponds to (interior - min_X) / interior cells covered
+>> Saved (total 1.6s)

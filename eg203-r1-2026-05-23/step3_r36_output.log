@@ -1,0 +1,134 @@
+>> EG203 R36: MGF/sub-Gaussian test at M=60
+   |candidates| = 6
+   total CRT classes (combinations) = 5,184,000
+>> Enumerating ALL CRT classes...
+   processed 50000/5184000, X range so far: [1668, 1779]  (1.4s)
+   processed 100000/5184000, X range so far: [1668, 1779]  (2.8s)
+   processed 150000/5184000, X range so far: [1668, 1779]  (4.6s)
+   processed 200000/5184000, X range so far: [1668, 1779]  (6.2s)
+   processed 250000/5184000, X range so far: [1668, 1780]  (7.7s)
+   processed 300000/5184000, X range so far: [1664, 1780]  (9.2s)
+   processed 350000/5184000, X range so far: [1664, 1780]  (10.7s)
+   processed 400000/5184000, X range so far: [1664, 1780]  (12.2s)
+   processed 450000/5184000, X range so far: [1664, 1781]  (13.8s)
+   processed 500000/5184000, X range so far: [1660, 1781]  (15.4s)
+   processed 550000/5184000, X range so far: [1660, 1781]  (16.9s)
+   processed 600000/5184000, X range so far: [1660, 1781]  (18.4s)
+   processed 650000/5184000, X range so far: [1660, 1781]  (19.8s)
+   processed 700000/5184000, X range so far: [1660, 1781]  (21.2s)
+   processed 750000/5184000, X range so far: [1660, 1781]  (22.6s)
+   processed 800000/5184000, X range so far: [1660, 1781]  (24.0s)
+   processed 850000/5184000, X range so far: [1660, 1781]  (25.3s)
+   processed 900000/5184000, X range so far: [1660, 1781]  (26.7s)
+   processed 950000/5184000, X range so far: [1660, 1781]  (28.1s)
+   processed 1000000/5184000, X range so far: [1660, 1781]  (29.5s)
+   processed 1050000/5184000, X range so far: [1660, 1781]  (30.9s)
+   processed 1100000/5184000, X range so far: [1660, 1781]  (32.3s)
+   processed 1150000/5184000, X range so far: [1660, 1781]  (33.6s)
+   processed 1200000/5184000, X range so far: [1660, 1781]  (35.0s)
+   processed 1250000/5184000, X range so far: [1660, 1781]  (36.4s)
+   processed 1300000/5184000, X range so far: [1660, 1805]  (37.8s)
+   processed 1350000/5184000, X range so far: [1660, 1805]  (39.1s)
+   processed 1400000/5184000, X range so far: [1660, 1805]  (40.5s)
+   processed 1450000/5184000, X range so far: [1660, 1805]  (41.8s)
+   processed 1500000/5184000, X range so far: [1660, 1805]  (43.2s)
+   processed 1550000/5184000, X range so far: [1660, 1805]  (44.5s)
+   processed 1600000/5184000, X range so far: [1660, 1805]  (45.9s)
+   processed 1650000/5184000, X range so far: [1660, 1805]  (47.2s)
+   processed 1700000/5184000, X range so far: [1660, 1805]  (48.5s)
+   processed 1750000/5184000, X range so far: [1658, 1805]  (49.9s)
+   processed 1800000/5184000, X range so far: [1655, 1805]  (51.2s)
+   processed 1850000/5184000, X range so far: [1655, 1805]  (52.6s)
+   processed 1900000/5184000, X range so far: [1655, 1805]  (53.9s)
+   processed 1950000/5184000, X range so far: [1655, 1805]  (55.2s)
+   processed 2000000/5184000, X range so far: [1655, 1805]  (56.7s)
+   processed 2050000/5184000, X range so far: [1655, 1805]  (58.0s)
+   processed 2100000/5184000, X range so far: [1655, 1805]  (59.3s)
+   processed 2150000/5184000, X range so far: [1655, 1805]  (60.7s)
+   processed 2200000/5184000, X range so far: [1655, 1805]  (62.0s)
+   processed 2250000/5184000, X range so far: [1655, 1805]  (63.5s)
+   processed 2300000/5184000, X range so far: [1655, 1805]  (64.8s)
+   processed 2350000/5184000, X range so far: [1655, 1805]  (66.1s)
+   processed 2400000/5184000, X range so far: [1655, 1805]  (67.6s)
+   processed 2450000/5184000, X range so far: [1655, 1805]  (69.0s)
+   processed 2500000/5184000, X range so far: [1655, 1805]  (70.4s)
+   processed 2550000/5184000, X range so far: [1655, 1805]  (71.8s)
+   processed 2600000/5184000, X range so far: [1655, 1805]  (73.2s)
+   processed 2650000/5184000, X range so far: [1655, 1805]  (74.6s)
+   processed 2700000/5184000, X range so far: [1655, 1805]  (76.0s)
+   processed 2750000/5184000, X range so far: [1655, 1805]  (77.3s)
+   processed 2800000/5184000, X range so far: [1655, 1805]  (78.7s)
+   processed 2850000/5184000, X range so far: [1655, 1805]  (80.2s)
+   processed 2900000/5184000, X range so far: [1655, 1805]  (81.6s)
+   processed 2950000/5184000, X range so far: [1655, 1805]  (83.2s)
+   processed 3000000/5184000, X range so far: [1655, 1805]  (84.8s)
+   processed 3050000/5184000, X range so far: [1655, 1805]  (86.3s)
+   processed 3100000/5184000, X range so far: [1655, 1805]  (87.8s)
+   processed 3150000/5184000, X range so far: [1655, 1805]  (89.2s)
+   processed 3200000/5184000, X range so far: [1655, 1805]  (90.7s)
+   processed 3250000/5184000, X range so far: [1655, 1805]  (92.2s)
+   processed 3300000/5184000, X range so far: [1655, 1805]  (93.6s)
+   processed 3350000/5184000, X range so far: [1655, 1805]  (95.0s)
+   processed 3400000/5184000, X range so far: [1655, 1805]  (96.3s)
+   processed 3450000/5184000, X range so far: [1655, 1805]  (97.7s)
+   processed 3500000/5184000, X range so far: [1655, 1805]  (99.1s)
+   processed 3550000/5184000, X range so far: [1655, 1805]  (100.5s)
+   processed 3600000/5184000, X range so far: [1655, 1805]  (102.0s)
+   processed 3650000/5184000, X range so far: [1655, 1805]  (103.4s)
+   processed 3700000/5184000, X range so far: [1655, 1805]  (104.7s)
+   processed 3750000/5184000, X range so far: [1655, 1805]  (106.0s)
+   processed 3800000/5184000, X range so far: [1655, 1805]  (107.4s)
+   processed 3850000/5184000, X range so far: [1655, 1805]  (108.8s)
+   processed 3900000/5184000, X range so far: [1655, 1805]  (110.5s)
+   processed 3950000/5184000, X range so far: [1655, 1805]  (112.0s)
+   processed 4000000/5184000, X range so far: [1655, 1805]  (113.5s)
+   processed 4050000/5184000, X range so far: [1655, 1805]  (115.0s)
+   processed 4100000/5184000, X range so far: [1655, 1805]  (116.5s)
+   processed 4150000/5184000, X range so far: [1655, 1805]  (118.0s)
+   processed 4200000/5184000, X range so far: [1655, 1805]  (119.4s)
+   processed 4250000/5184000, X range so far: [1655, 1805]  (120.9s)
+   processed 4300000/5184000, X range so far: [1655, 1805]  (122.3s)
+   processed 4350000/5184000, X range so far: [1655, 1805]  (123.8s)
+   processed 4400000/5184000, X range so far: [1655, 1805]  (125.4s)
+   processed 4450000/5184000, X range so far: [1655, 1805]  (126.9s)
+   processed 4500000/5184000, X range so far: [1655, 1805]  (128.3s)
+   processed 4550000/5184000, X range so far: [1655, 1805]  (129.9s)
+   processed 4600000/5184000, X range so far: [1655, 1805]  (131.3s)
+   processed 4650000/5184000, X range so far: [1655, 1805]  (132.8s)
+   processed 4700000/5184000, X range so far: [1655, 1805]  (134.2s)
+   processed 4750000/5184000, X range so far: [1655, 1805]  (135.8s)
+   processed 4800000/5184000, X range so far: [1655, 1805]  (137.2s)
+   processed 4850000/5184000, X range so far: [1655, 1805]  (138.7s)
+   processed 4900000/5184000, X range so far: [1655, 1805]  (140.3s)
+   processed 4950000/5184000, X range so far: [1655, 1805]  (141.9s)
+   processed 5000000/5184000, X range so far: [1655, 1805]  (143.4s)
+   processed 5050000/5184000, X range so far: [1655, 1805]  (144.9s)
+   processed 5100000/5184000, X range so far: [1655, 1805]  (146.4s)
+   processed 5150000/5184000, X range so far: [1655, 1805]  (147.9s)
+
+================ R36 RESULT ================
+M = 60, |classes| = 5184000
+mu = 1706.1433, sigma = 28.7297
+min X = 1655, max X = 1805
+#classes with X = 0: 0
+#classes with X = 1: 0
+#classes with X <= mu/2: 0
+#classes with X <= 1: 0
+empirical kurtosis = 0.3733
+
+>> MGF check (sub-Gaussian condition):
+   For each lambda, compare log E[exp(lambda(X-mu))] to lambda^2 sigma^2/2
+   lambda =    0.001: log MGF = 0.000416, Gaussian bound = 0.000413, ratio = 1.0090  super-G
+   lambda =    0.005: log MGF = 0.010787, Gaussian bound = 0.010317, ratio = 1.0455  super-G
+   lambda =    0.010: log MGF = 0.045038, Gaussian bound = 0.041270, ratio = 1.0913  super-G
+   lambda =    0.050: log MGF = 1.353723, Gaussian bound = 1.031745, ratio = 1.3121  super-G
+   lambda =    0.100: log MGF = 4.787329, Gaussian bound = 4.126981, ratio = 1.1600  super-G
+   lambda =    0.500: log MGF = 41.453224, Gaussian bound = 103.174521, ratio = 0.4018  sub-G
+   lambda =    1.000: log MGF = 90.200825, Gaussian bound = 412.698083, ratio = 0.2186  sub-G
+
+>> X distribution (rare tail):
+   smallest 20 X values: [1655, 1655, 1655, 1655, 1655, 1655, 1655, 1655, 1655, 1655, 1655, 1655, 1655, 1655, 1655, 1655, 1655, 1655, 1655, 1655]
+   m-combo achieving min X = 1655: [(5, 2), (7, 3), (11, 2), (13, 4), (31, 5), (61, 12)]
+
+>> EG203 FAILS at M=60 (min X = 1655 > 0)
+>> Saved (total 149.8s)

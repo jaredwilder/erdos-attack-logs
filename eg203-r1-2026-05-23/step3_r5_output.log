@@ -1,0 +1,27 @@
+>> EG203 R5: MWU vs greedy at L2=L3=5040, Pmax=200000
+   |candidates| = 31
+   S(M) = 1.021429, predicted independence coverage 1 - exp(-S) = 0.6399
+>> Building interior mask...
+   interior cells = 25,391,521
+>> Precomputing per-prime coset maps...
+   precomputed in 5.4s (3150 MB)
+
+>> [beta=1.0] MWU run with beta=1.0
+Traceback (most recent call last):
+  File "C:\Users\jared\Local Sites\woocommerce-enterprise\oracle\runs\eg203_r1_20260523\step3_r5_mwu_at_5040.py", line 179, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\jared\Local Sites\woocommerce-enterprise\oracle\runs\eg203_r1_20260523\step3_r5_mwu_at_5040.py", line 154, in main
+    results[f"beta_{beta}"] = run_mwu(candidates, prime_cmaps, beta, interior, label=f"beta={beta}")
+                              ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jared\Local Sites\woocommerce-enterprise\oracle\runs\eg203_r1_20260523\step3_r5_mwu_at_5040.py", line 106, in run_mwu
+    print(f"   iter {iteration:3d}: p={best_p:6d} (lcm={lcm(d2_,d3_):4d}) c={best_c:6d}  "
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          f"score={best_score:12,.4f}  cov={cov:9,d} ({cov/int(interior_mask.sum())*100:5.2f}%)  "
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          f"L\u221e={L_inf:.4e}", flush=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jared\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u221e' in position 90: character maps to <undefined>

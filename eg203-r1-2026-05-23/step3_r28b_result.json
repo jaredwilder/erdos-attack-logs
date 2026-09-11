@@ -1,0 +1,17 @@
+{
+  "M": 5040,
+  "n_samples": 100,
+  "mu": 8612507.7,
+  "sigma": 337583.58749084646,
+  "var": 113962678543.19,
+  "min_X": 8001053,
+  "max_X": 9705989,
+  "skewness": 0.49751463107805344,
+  "excess_kurtosis": 0.0221885214176889,
+  "sub_gaussian": false,
+  "mu_over_sigma": 25.512222806843436,
+  "log_gaussian_upper": -325.4367562730112,
+  "log_prod_primes": 151.8307845301101,
+  "log_expected_X0_classes_gaussian": -173.60597174290112,
+  "elapsed_sec": 221.73242092132568
+}

@@ -1,0 +1,30 @@
+>> EG203 R24: 2-swap m-search at M=720720
+   |candidates| = 97
+   baseline established with 97 primes
+   baseline m has 299 digits
+   baseline primes in [1, 50]^2: 8
+     positions: [(2, 10), (6, 5), (6, 16), (30, 25), (39, 50), (43, 34), (45, 41), (49, 24)]
+>> 2-swap on smallest 5 primes by lcm...
+   swap primes: [(5, 4), (7, 6), (11, 10), (23, 11), (13, 12)]
+   coset counts: [4, 6, 10, 11, 12]
+   NEW BEST [1]: swap p=5 c=3->1, p=7 c=6->1  primes=7  (2.9s)
+   NEW BEST [3]: swap p=5 c=3->1, p=7 c=6->3  primes=2  (8.3s)
+   tested 50  best=2  (125.9s)
+   tested 100  best=2  (237.9s)
+   NEW BEST [141]: swap p=5 c=3->4, p=13 c=8->1  primes=1  (336.8s)
+   tested 150  best=1  (360.0s)
+   tested 200  best=1  (477.1s)
+   tested 250  best=1  (588.8s)
+   NEW BEST [266]: swap p=7 c=6->5, p=23 c=3->18  primes=0  (628.4s)
+   ZERO PRIMES at [1, 50]^2! Verifying at larger boxes...
+     [1, 75]^2 (5625 cells): 8 primes
+       positions: [(1, 59), (7, 58), (10, 53), (38, 66), (46, 70)]
+     [1, 100]^2 (10000 cells): 15 primes
+       positions: [(1, 59), (7, 58), (10, 53), (38, 66), (46, 70)]
+
+================ R24 RESULT ================
+M = 720720, swap primes (smallest by lcm): [5, 7, 11, 23, 13]
+n_tested = 266
+baseline primes in [1, 50]^2: 8
+best primes in [1, 50]^2: 0 (swap p=7 c=6->5, p=23 c=3->18)
+>> Saved (total 651.0s)

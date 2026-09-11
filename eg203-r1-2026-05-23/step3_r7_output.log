@@ -1,0 +1,27 @@
+>> EG203 R7: structural analysis of uncovered cells at M=L=5040
+   |candidates| = 31
+>> Running greedy to reproduce R5/R6 plateau...
+   uncovered = 7,181,051 of 25,391,521 interior cells (28.28%)  (elapsed 17.0s)
+
+>> Test A: marginal distributions
+   row sums: min=0 max=1802 mean=1424.8 std=205.7  chi-sq vs uniform: 149723.1 (df=5039)
+   col sums: min=0 max=2169 mean=1424.8 std=198.0  chi-sq vs uniform: 138741.5
+   row uniformity: chi-sq/df = 29.7129  (>>1 means highly non-uniform)
+   col uniformity: chi-sq/df = 27.5335
+
+>> Test B: 2D autocorrelation via FFT (looking for structural shifts)
+   P[0,0] = 5.16e+13  (= N^2 = 5.16e+13, sanity)
+   max off-peak |F|^2 = 7.86e+12 at (k=1260, l=3780)
+   mean off-peak |F|^2 = 5.15e+06
+   peak ratio: 1525538.0931  (>100 => strong structure; ~1 => random)
+
+>> Test C: entropy vs null
+   independence prediction (uncov frac of TORUS): 0.335871
+   measured (uncov frac of TORUS): 0.282701
+   measured (uncov frac of INTERIOR): 0.282813
+   measured / expected = 0.8417  (<1 means greedy beat indep)
+
+>> Test D: single-prime extension test (primes q outside current set)
+   uncov cells: 7,181,051
+   testing primes q <= 500000 not in current set...
+   ... tested 500 primes, best so far: q=23 covers 9.09% of uncov
